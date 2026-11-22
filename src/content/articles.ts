@@ -131,9 +131,9 @@ export function getArticleJsonLd(article: Article) {
       name: "Sui Magazine",
       logo: {
         "@type": "ImageObject",
-        url: `${SITE_URL}/logo.svg`,
-        width: 200,
-        height: 60,
+        url: `${SITE_URL}/logo.png`,
+        width: 1774,
+        height: 887,
       },
     },
     datePublished: ARTICLE_DATE_PUBLISHED,

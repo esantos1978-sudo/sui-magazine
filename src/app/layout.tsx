@@ -26,8 +26,8 @@ const playfair = Playfair_Display({
  * Datos estructurados globales de la publicación.
  *
  * `WebSite` identifica el sitio y `publisher` declara la organización
- * responsable. El logotipo oficial es el SVG tipográfico de `/logo.svg`
- * (viewBox 200 × 60, fondo transparente).
+ * responsable. El logotipo oficial es el wordmark «Sui» de `/logo.png`
+ * (1774 × 887, PNG sobre fondo crema).
  */
 const structuredData = {
   "@context": "https://schema.org",
@@ -41,9 +41,9 @@ const structuredData = {
     name: "SUI Magazine",
     logo: {
       "@type": "ImageObject",
-      url: "https://suimagazine.com/logo.svg",
-      width: 200,
-      height: 60,
+      url: "https://suimagazine.com/logo.png",
+      width: 1774,
+      height: 887,
     },
   },
 };
@@ -82,9 +82,9 @@ export const metadata: Metadata = {
       "Revista editorial sobre diseño, bienestar y tecnología del baño inteligente.",
     images: [
       {
-        url: "/og-default.jpg",
-        width: 1200,
-        height: 630,
+        url: "/logo.png",
+        width: 1774,
+        height: 887,
         alt: "SUI Magazine",
       },
     ],
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
     title: "SUI Magazine",
     description:
       "Revista editorial sobre diseño, bienestar y tecnología del baño inteligente.",
-    images: ["/og-default.jpg"],
+    images: ["/logo.png"],
   },
 };
 
