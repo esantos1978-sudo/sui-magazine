@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 
+import MobileMenu from "@/components/MobileMenu";
 import { institutionalNavigation, silos } from "@/content/silos";
 
 /**
@@ -29,6 +30,11 @@ type LayoutProps = {
 /**
  * Estructura editorial común: header minimalista, contenido y footer.
  * El fondo stone-50 y la tipografía sans se heredan a todas las páginas.
+ *
+ * En móvil la cabecera no muestra la lista horizontal (se recortaba a partir de
+ * 320 px): el logotipo ocupa el primer plano y `MobileMenu` abre un índice a
+ * pantalla completa. Desde `md` se recupera la navegación horizontal de
+ * siempre, sin duplicar el header ni las rutas.
  */
 export default function Layout({ children }: LayoutProps) {
   return (
@@ -38,14 +44,14 @@ export default function Layout({ children }: LayoutProps) {
           <Link
             href="/"
             aria-label="Sui Magazine, inicio"
-            className="shrink-0 font-serif text-2xl tracking-tight text-stone-900 transition-colors duration-300 hover:text-stone-600"
+            className="shrink-0 font-serif text-3xl tracking-tight text-stone-900 transition-colors duration-300 hover:text-stone-600 md:text-2xl"
           >
             Sui
           </Link>
 
           <nav
             aria-label="Navegación principal"
-            className="min-w-0 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+            className="hidden min-w-0 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:block"
           >
             <ul className="flex items-center gap-3 whitespace-nowrap sm:gap-6">
               {navigation.map((item) => (
@@ -60,6 +66,8 @@ export default function Layout({ children }: LayoutProps) {
               ))}
             </ul>
           </nav>
+
+          <MobileMenu items={navigation} />
         </div>
       </header>
 

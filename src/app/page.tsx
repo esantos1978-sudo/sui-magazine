@@ -173,7 +173,7 @@ export default function Home() {
           <div className="mx-auto mb-12 h-px w-16 bg-stone-500"></div>
 
           {/* Frase principal */}
-          <blockquote className="mb-8 font-serif text-display leading-[1.04] tracking-tight text-white md:text-[100px]">
+          <blockquote className="mb-8 font-serif text-display leading-[1.04] tracking-tight text-white max-[767px]:text-[clamp(2.5rem,12vw,5rem)] md:text-[100px]">
             El baño no es un lugar.
             <br />
             Es el único momento del día que es solo tuyo.
@@ -226,7 +226,7 @@ export default function Home() {
               </div>
 
               {/* Contenido a la derecha */}
-              <div className="flex-1 pt-2">
+              <div className="w-full min-w-0 flex-1 pt-2">
                 {/* Categoría arriba */}
                 <div className="mb-6 flex items-center justify-between">
                   <span className="text-eyebrow uppercase text-stone-500">
@@ -238,7 +238,7 @@ export default function Home() {
                 </div>
 
                 {/* Título grande */}
-                <h3 className="mb-4 text-h2 tracking-tight transition-colors group-hover:text-stone-600">
+                <h3 className="mb-4 text-h2 tracking-tight transition-colors group-hover:text-stone-600 max-[374px]:text-[2rem]">
                   SOSTENIBILIDAD
                 </h3>
 
@@ -274,7 +274,7 @@ export default function Home() {
               </div>
 
               {/* Contenido a la derecha */}
-              <div className="flex-1 pt-2">
+              <div className="w-full min-w-0 flex-1 pt-2">
                 {/* Categoría arriba */}
                 <div className="mb-6 flex items-center justify-between">
                   <span className="text-eyebrow uppercase text-stone-500">
@@ -286,7 +286,7 @@ export default function Home() {
                 </div>
 
                 {/* Título grande */}
-                <h3 className="mb-4 text-h2 tracking-tight transition-colors group-hover:text-stone-600">
+                <h3 className="mb-4 text-h2 tracking-tight transition-colors group-hover:text-stone-600 max-[374px]:text-[2rem]">
                   TAPA INTELIGENTE
                 </h3>
 
@@ -322,7 +322,7 @@ export default function Home() {
               </div>
 
               {/* Contenido a la derecha */}
-              <div className="flex-1 pt-2">
+              <div className="w-full min-w-0 flex-1 pt-2">
                 {/* Categoría arriba */}
                 <div className="mb-6 flex items-center justify-between">
                   <span className="text-eyebrow uppercase text-stone-500">
@@ -334,7 +334,7 @@ export default function Home() {
                 </div>
 
                 {/* Título grande */}
-                <h3 className="mb-4 text-h2 tracking-tight transition-colors group-hover:text-stone-600">
+                <h3 className="mb-4 text-h2 tracking-tight transition-colors group-hover:text-stone-600 max-[374px]:text-[2rem]">
                   INSTALACIÓN
                 </h3>
 
