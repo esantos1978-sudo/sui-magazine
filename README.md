@@ -180,6 +180,9 @@ npm run start
 | `npm run start` | `next start` | Sirve el build de producción. Requiere haber ejecutado `npm run build` antes. |
 | `npm run lint` | `next lint` | Ejecuta ESLint con `next/core-web-vitals` y `next/typescript`. |
 | `npm run scrape` | `node scripts/scraper.mjs` | Ejecuta el agente extractor de imágenes con Playwright. Requiere Chromium instalado. |
+| `npm run assets` | `node scripts/assets-audit.mjs` | Recorre las 31 rutas en escritorio y móvil y valida los recursos visuales: HTTP 404, `alt` ausente o incorrecto, proporción, resolución y caja de mayúsculas de cada ruta `/images/`. Requiere el sitio arrancado (ver abajo). |
+
+> El resto de la suite de accesibilidad (`npm run a11y`, `a11y:compare`, `a11y:photo`, `a11y:contrast`…) se documenta en [`scripts/a11y-README.md`](scripts/a11y-README.md).
 
 > Actualmente no hay script de tests automatizados.
 
@@ -231,7 +234,7 @@ Edita el array `products` de `scripts/scraper.mjs`:
 - **Modelos descatalogados o cambiantes:** VOGO y Brondell pueden requerir revisión manual. Las imágenes actuales de respaldo pertenecen a su gama, pero no necesariamente al modelo exacto del ranking.
 - **Cambios de maquetación:** si un fabricante modifica su web, pueden ser necesarios ajustes en los selectores o en las palabras clave.
 - **Uso editorial:** las imágenes pertenecen a sus fabricantes. Antes de publicarlas, revisa sus condiciones de uso y prioriza material de prensa oficial.
-- **Imagen de Xiaomi pendiente:** la página `/seleccion` ya renderiza las imágenes de `public/images/productos/` con un contenedor 4:3 y `object-contain`. El archivo `xiaomi-smart-seat.jpg` sigue pendiente porque `mi.com` bloqueó la descarga; hasta añadirlo, el navegador mostrará un recurso roto en esa ficha.
+- **Imagen de Xiaomi pendiente:** `mi.com` responde HTTP 403 a los clientes automatizados, así que la foto nunca llegó a descargarse y `public/images/productos/xiaomi-smart-seat.jpg` no existe en el repositorio. La ficha de `/seleccion` comprueba el archivo en tiempo de build con `hasProductImage()` y, mientras falte, el marco 4:3 muestra una etiqueta tipográfica con el nombre del modelo (`font-serif text-body-lg text-stone-500`): no se hace la petición, no hay 404 y no se inventa material gráfico. En cuanto se deposite el archivo oficial con ese nombre, la foto sustituye a la etiqueta sin tocar código.
 
 ---
 

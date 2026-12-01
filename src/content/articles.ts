@@ -55,7 +55,7 @@ export const articles: Article[] = [
       "Cómo el lavado con agua reduce el consumo de papel y el impacto ambiental del baño.",
     image: "/images/articulos/sostenibilidad.jpg",
     imageAlt:
-      "Baño minimalista con inodoro japonés y materiales sostenibles",
+      "Baño con bañera, lavabo de piedra y suelo de cantos rodados, junto a varias plantas de interior",
     date: "Octubre 2026",
     silo: "tecnologia",
   },

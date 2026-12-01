@@ -80,7 +80,8 @@ const technologyAreas: TechnologyArea[] = [
     cta: "EXPLORAR SOSTENIBILIDAD",
     href: "/tecnologia/sostenibilidad",
     image: "/images/articulos/sostenibilidad.jpg",
-    imageAlt: "Baño minimalista con inodoro japonés y materiales sostenibles",
+    imageAlt:
+      "Baño con bañera, lavabo de piedra y suelo de cantos rodados, junto a varias plantas de interior",
   },
 ];
 

@@ -107,7 +107,7 @@ export default function MarcasPage() {
       <section className="relative flex min-h-[50vh] items-center overflow-hidden px-6 py-20 md:py-32">
         <Image
           src="/images/marcas/hero-marcas.jpg"
-          alt="Showroom editorial con varios modelos de inodoros inteligentes de diferentes fabricantes en un baño de lujo con luz natural y vistas al mar."
+          alt="Showroom editorial con varios inodoros inteligentes de distintos fabricantes en un baño de lujo"
           fill
           priority
           sizes="100vw"

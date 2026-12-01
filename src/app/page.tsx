@@ -217,7 +217,7 @@ export default function Home() {
               <div className="w-full flex-shrink-0 overflow-hidden md:w-1/3">
                 <Image
                   src="/images/articulos/sostenibilidad.jpg"
-                  alt="Baño minimalista con inodoro japonés y materiales sostenibles"
+                  alt="Baño con bañera, lavabo de piedra y suelo de cantos rodados, junto a varias plantas de interior"
                   width={800}
                   height={600}
                   sizes="(min-width: 768px) 33vw, 100vw"
@@ -313,7 +313,7 @@ export default function Home() {
               <div className="w-full flex-shrink-0 overflow-hidden md:w-1/3">
                 <Image
                   src="/images/articulos/instalacion.jpg"
-                  alt="Instalación de un bidé japonés en un baño doméstico"
+                  alt="Herramientas y materiales preparados para instalar un bidé japonés sobre una superficie de piedra"
                   width={800}
                   height={600}
                   sizes="(min-width: 768px) 33vw, 100vw"

@@ -387,12 +387,17 @@ export default function GuiaPage() {
         que da aire al bloque técnico que viene después. Sin overlay, porque la
         mitad derecha de la foto ya está desenfocada y clara. El bloque estrecha
         su ancho en tablet para que la cita no se salga de esa zona.
+
+        La textura es puramente decorativa: no aporta información al contenido
+        (quien lee la cita no necesita que se le describa la piedra), así que se
+        oculta a los lectores de pantalla con `alt=""` + `aria-hidden`.
       */}
       <section className="relative h-[50vh] min-h-[400px] overflow-hidden">
         <div className="absolute inset-0">
           <Image
             src="/images/atmosfericas/textura-piedra-travertino.jpg"
-            alt="Textura natural de piedra travertino con luz suave"
+            alt=""
+            aria-hidden="true"
             fill
             sizes="100vw"
             className="object-cover object-[100%_50%] md:object-[0%_50%]"

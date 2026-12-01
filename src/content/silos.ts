@@ -161,7 +161,7 @@ export const silos: Silo[] = [
     summary: "Autonomía, accesibilidad y cuidado para un baño más humano.",
     image: {
       src: "/images/guia/shoji-luz.jpg",
-      alt: "Luz natural atravesando un espacio de baño sereno y minimalista",
+      alt: "Luz natural atravesando puertas shoji en una sala japonesa de tatami",
     },
     subcategories: [
       {
@@ -288,7 +288,7 @@ export const silos: Silo[] = [
       "Lanzamientos, noticias y tendencias para entender hacia dónde va el baño.",
     image: {
       src: "/images/articulos/sostenibilidad.jpg",
-      alt: "Baño minimalista con inodoro japonés y materiales sostenibles",
+      alt: "Baño con bañera, lavabo de piedra y suelo de cantos rodados, junto a varias plantas de interior",
     },
     subcategories: [
       {

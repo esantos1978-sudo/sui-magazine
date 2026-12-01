@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 
 /**
  * La página se renderiza dentro del Layout global definido en
@@ -46,10 +48,37 @@ const criteria = [
   },
 ];
 
+/**
+ * Comprueba que la foto del producto existe en `public/` antes de pintarla.
+ *
+ * La imagen de Xiaomi nunca llegó a descargarse: `mi.com` responde HTTP 403 a
+ * los clientes automatizados y no hay copia en el histórico del proyecto ni en
+ * archivos web. Un `<img>` que apunta a un archivo inexistente devuelve 404 y
+ * muestra el icono de imagen rota, así que la ficha cambia la foto por una
+ * etiqueta tipográfica con el nombre del modelo. En cuanto se deposite el
+ * archivo oficial en `public/images/productos/`, la foto vuelve sin tocar este
+ * código: la página se prerenderiza, por lo que la comprobación se resuelve en
+ * el build.
+ */
+const hasProductImage = (publicPath: string) =>
+  existsSync(join(process.cwd(), "public", publicPath));
+
+/**
+ * Marco 4:3 de la ficha, compartido por la foto y por la etiqueta que la
+ * sustituye cuando el archivo no existe. Al ser el mismo contenedor, el ritmo
+ * vertical de la rejilla no cambia según haya imagen o no.
+ */
+const productFrame =
+  "mb-8 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-sm bg-stone-50";
+
 type SelectionProduct = {
   /** Nombre comercial del modelo. */
   name: string;
-  /** Ruta pública de la imagen del producto. */
+  /**
+   * Ruta pública de la imagen del producto. Puede no existir todavía: mientras
+   * el archivo no esté en `public/`, la ficha muestra en su lugar una etiqueta
+   * tipográfica con el nombre del modelo.
+   */
   image: string;
   /** Eslogan editorial de una línea. */
   tagline: string;
@@ -249,15 +278,32 @@ export default function SeleccionPage() {
               key={product.name}
               className="border-b border-stone-200 py-12 first:pt-0"
             >
-              <div className="w-full aspect-[4/3] bg-stone-50 rounded-sm overflow-hidden mb-8 flex items-center justify-center">
-                {/* Se usa <img> estándar por requisito de diseño editorial. */}
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={product.image}
-                  alt={product.name}
-                  className="w-full h-full object-contain p-4 hover:scale-105 transition-transform duration-500"
-                />
-              </div>
+              {hasProductImage(product.image) ? (
+                <div className={productFrame}>
+                  {/* Se usa <img> estándar por requisito de diseño editorial. */}
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={product.image}
+                    alt={product.name}
+                    className="h-full w-full object-contain p-4 transition-transform duration-500 hover:scale-105"
+                  />
+                </div>
+              ) : (
+                /*
+                 * Reserva tipográfica: mientras no exista la foto, el marco 4:3
+                 * muestra el nombre del modelo en serif y en gris secundario,
+                 * como etiqueta de catálogo. Se mantiene el ritmo de la rejilla
+                 * sin inventar una imagen que no corresponde al modelo. No se
+                 * oculta a lectores de pantalla (`aria-hidden` se reserva para
+                 * lo decorativo): es texto real que además repite, sin aportar
+                 * datos nuevos, el nombre del `h3` inmediatamente posterior.
+                 */
+                <div className={productFrame}>
+                  <p className="max-w-xs text-balance text-center font-serif text-body-lg text-stone-500">
+                    {product.name}
+                  </p>
+                </div>
+              )}
 
               <div className="flex flex-col gap-5 sm:flex-row sm:gap-8">
                 <span

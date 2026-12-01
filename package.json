@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "scrape": "node scripts/scraper.mjs",
+    "assets": "node scripts/assets-audit.mjs",
     "a11y": "node scripts/a11y-audit.mjs",
     "a11y:compare": "node scripts/a11y-compare.mjs",
     "a11y:photo": "node scripts/a11y-photo.mjs",

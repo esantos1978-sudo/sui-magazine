@@ -34,26 +34,36 @@ type SolutionCardData = {
   label: string;
 };
 
+/**
+ * Escenarios según la situación de la persona.
+ *
+ * Los tres primeros apuntaban a anclas (`/bienestar#autonomia`,
+ * `/bienestar#dependencia-moderada`, `/bienestar#entorno-profesional`) que no
+ * existen en la página pilar: el silo Bienestar se organiza en cuatro artículos
+ * (autonomía personal, accesibilidad, envejecimiento y cuidado asistido), no en
+ * esos tres bloques. Se enlaza a la página real que cubre cada escenario para
+ * no dejar enlaces muertos.
+ */
 const situationCards: SolutionCardData[] = [
   {
     title: "Autonomía con apoyo",
     description:
       "Para quien quiere mantener el control de su higiene con una ayuda puntual. Soluciones que reducen esfuerzos sin sustituir decisiones.",
-    href: "/bienestar#autonomia",
+    href: "/bienestar/higiene-personal-movilidad-reducida",
     label: "Ver soluciones de autonomía",
   },
   {
     title: "Dependencia moderada",
     description:
       "Cuando la movilidad o la fuerza ya no permiten el gesto de siempre, el baño necesita ayudas técnicas, mandos accesibles y una instalación pensada para cuidar.",
-    href: "/bienestar#dependencia-moderada",
+    href: "/bienestar/tecnologia-higiene-asistida",
     label: "Ver soluciones de dependencia",
   },
   {
     title: "Entorno profesional",
     description:
       "Residencias, centros de día y espacios compartidos donde la higiene debe ser cómoda, fácil de mantener y respetuosa con la intimidad.",
-    href: "/bienestar#entorno-profesional",
+    href: "/profesionales",
     label: "Ver soluciones profesionales",
   },
 ];
