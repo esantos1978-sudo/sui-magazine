@@ -9,8 +9,8 @@ import { totoProducts } from "@/data/brands/toto";
  * Ficha de marca de TOTO dentro del silo Marcas.
  *
  * Es la plantilla editorial que se reutilizará para el resto de fabricantes:
- * hero de sección, retrato de marca, pilares tecnológicos, selección de
- * producto y cierre de colaboración.
+ * hero de sección, retrato de marca, pilares tecnológicos y selección de
+ * producto. La ficha es contenido editorial: no incluye llamadas comerciales.
  *
  * Se renderiza dentro del Layout global de `src/app/layout.tsx`, que ya
  * incluye el header, el `<main>` y el footer; por eso aquí no se vuelve a
@@ -245,32 +245,6 @@ export default function TotoBrandPage() {
             </li>
           ))}
         </ol>
-      </section>
-      {/* 5. Cierre de colaboración: la ficha también es una herramienta de pitch. */}
-      <section className="bg-stone-100 px-6 py-24">
-        <div className="mx-auto max-w-2xl text-center">
-          <div
-            className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
-            aria-hidden="true"
-          ></div>
-          <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
-            Colaboraciones
-          </p>
-          <h2 className="mb-5 mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
-            Así se cuenta una marca
-          </h2>
-          <p className="mb-8 font-sans text-body-base leading-relaxed text-stone-600">
-            Esta ficha es una plantilla editorial reutilizable: relato de marca,
-            pilares tecnológicos y selección de producto. Podemos adaptarla a tu
-            catálogo, a tu tono y a tus objetivos de comunicación.
-          </p>
-          <Link
-            href="/contacto"
-            className="inline-block border border-stone-900 px-6 py-3 text-sm font-medium tracking-wide text-stone-900 transition hover:bg-stone-900 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
-          >
-            Hablemos de una colaboración
-          </Link>
-        </div>
       </section>
     </div>
   );
