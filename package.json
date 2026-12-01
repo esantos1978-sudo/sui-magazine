@@ -7,7 +7,13 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "scrape": "node scripts/scraper.mjs"
+    "scrape": "node scripts/scraper.mjs",
+    "a11y": "node scripts/a11y-audit.mjs",
+    "a11y:compare": "node scripts/a11y-compare.mjs",
+    "a11y:photo": "node scripts/a11y-photo.mjs",
+    "a11y:photo:diff": "node scripts/a11y-photo-diff.mjs",
+    "a11y:visual": "node scripts/a11y-visual.mjs",
+    "a11y:contrast": "node scripts/a11y-contrast.mjs"
   },
   "dependencies": {
     "next": "14.2.33",
@@ -16,6 +22,7 @@
     "react-dom": "^18"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@types/node": "^20",
     "@types/react": "^18",
     "@types/react-dom": "^18",

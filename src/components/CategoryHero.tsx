@@ -43,16 +43,16 @@ export default function CategoryHero({
 
       <div className="relative z-10 mx-auto max-w-3xl px-6 text-center">
         <div
-          className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+          className="mx-auto mb-8 h-px w-12 bg-sage"
           aria-hidden="true"
         />
-        <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-300">
+        <p className="font-sans text-eyebrow uppercase tracking-wider text-hero-ink">
           {eyebrow}
         </p>
         <h1 className="mb-6 mt-4 text-balance font-serif text-h1 tracking-tight text-white">
           {titulo}
         </h1>
-        <p className="mx-auto max-w-2xl font-sans text-body-lg leading-relaxed text-stone-200">
+        <p className="mx-auto max-w-2xl font-sans text-body-lg leading-relaxed text-hero-ink">
           {descripcion}
         </p>
       </div>

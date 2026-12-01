@@ -59,10 +59,10 @@ export default function EditorialPage({
       <section className="bg-stone-100 px-6 py-24">
         <div className="mx-auto max-w-3xl text-center">
           <div
-            className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mb-8 h-px w-12 bg-sage"
             aria-hidden="true"
           />
-          <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+          <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
             {eyebrow}
           </p>
           <h1 className="mb-6 mt-4 text-balance font-serif text-h1 tracking-tight text-stone-900">
@@ -106,7 +106,7 @@ export default function EditorialPage({
               <ul className="mt-6 space-y-3 font-sans text-body-base leading-relaxed text-stone-700">
                 {section.items.map((item) => (
                   <li key={item} className="flex gap-3">
-                    <span className="text-[#7A8B7C]" aria-hidden="true">
+                    <span className="text-sage" aria-hidden="true">
                       →
                     </span>
                     <span>{item}</span>

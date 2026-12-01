@@ -128,7 +128,7 @@ export default function BideJaponesSostenibilidadPage() {
       {/* 1. Hero del artículo. */}
       <section className="flex h-[40vh] min-h-[320px] items-center justify-center bg-stone-100 px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-4 font-sans text-eyebrow uppercase text-stone-500">
+          <p className="mb-4 font-sans text-eyebrow uppercase text-ink-muted">
             Sostenibilidad · Sui Magazine
           </p>
           <h1 className="mb-4 text-balance font-serif text-h1 tracking-tight text-stone-900">
@@ -194,7 +194,7 @@ export default function BideJaponesSostenibilidadPage() {
             {waterBenefits.map((benefit, index) => (
               <li key={benefit.title} className="flex gap-4 leading-relaxed">
                 <span
-                  className="flex-none font-serif text-base leading-6 text-stone-400"
+                  className="flex-none font-serif text-base leading-6 text-ink-muted"
                   aria-hidden="true"
                 >
                   {String(index + 1).padStart(2, "0")}
@@ -217,7 +217,12 @@ export default function BideJaponesSostenibilidadPage() {
           El impacto real de una familia en un año
         </h2>
 
-        <div className="overflow-x-auto">
+        <div
+          className="overflow-x-auto focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
+          role="region"
+          aria-label="El impacto real de una familia en un año: tabla comparativa"
+          tabIndex={0}
+        >
           <table className="w-full min-w-[720px] border-collapse">
             <thead>
               <tr>

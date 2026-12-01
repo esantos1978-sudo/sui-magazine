@@ -31,7 +31,7 @@ export default function SiloGrid() {
             </div>
 
             <span
-              className="font-serif text-3xl text-stone-300 transition-colors duration-300 group-hover:text-[#7A8B7C]"
+              className="font-serif text-3xl text-ink-muted transition-colors duration-300 group-hover:text-sage"
               aria-hidden="true"
             >
               {String(index + 1).padStart(2, "0")}
@@ -51,7 +51,7 @@ export default function SiloGrid() {
               <li key={subcategory.href}>
                 <Link
                   href={subcategory.href}
-                  className="font-sans text-xs text-stone-500 transition-colors hover:text-stone-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
+                  className="font-sans text-xs text-ink-muted transition-colors hover:text-stone-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
                 >
                   {subcategory.label}
                 </Link>

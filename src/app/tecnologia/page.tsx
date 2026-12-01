@@ -120,16 +120,16 @@ export default function TecnologiaPage() {
 
         <div className="relative z-10 mx-auto max-w-3xl px-6 text-center">
           <div
-            className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mb-8 h-px w-12 bg-sage"
             aria-hidden="true"
           />
-          <p className="mb-4 font-sans text-eyebrow uppercase tracking-wider text-stone-300">
+          <p className="mb-4 font-sans text-eyebrow uppercase tracking-wider text-hero-ink">
             SUI MAGAZINE / TECNOLOGÍA
           </p>
           <h1 className="mb-6 text-balance font-serif text-h1 tracking-tight text-white">
             La inteligencia detrás del bienestar.
           </h1>
-          <p className="mx-auto max-w-2xl font-sans text-body-lg leading-relaxed text-stone-200">
+          <p className="mx-auto max-w-2xl font-sans text-body-lg leading-relaxed text-hero-ink">
             Exploramos las tecnologías que transforman la higiene cotidiana:
             sistemas de lavado, automatización, innovación y eficiencia. Una
             mirada a cómo la ingeniería redefine nuestra relación con el agua.
@@ -157,7 +157,7 @@ export default function TecnologiaPage() {
       {/* 3. Los tres territorios tecnológicos. */}
       <section className="bg-stone-50 px-6 py-24">
         <div className="mx-auto max-w-6xl">
-          <h2 className="mb-12 font-sans text-eyebrow uppercase tracking-wider text-[#7A8B7C]">
+          <h2 className="mb-12 font-sans text-eyebrow uppercase tracking-wider text-sage">
             ÁREAS DE EXPLORACIÓN
           </h2>
 
@@ -172,7 +172,7 @@ export default function TecnologiaPage() {
                   sizes="(min-width: 768px) 33vw, 100vw"
                   className="mb-6 aspect-[4/5] w-full rounded-sm bg-stone-200 object-cover"
                 />
-                <p className="mb-2 text-xs uppercase tracking-widest text-[#7A8B7C]">
+                <p className="mb-2 text-xs uppercase tracking-widest text-sage">
                   {area.eyebrow}
                 </p>
                 <h3 className="mb-3 font-serif text-xl text-stone-900">
@@ -183,7 +183,7 @@ export default function TecnologiaPage() {
                 </p>
                 <Link
                   href={area.href}
-                  className="inline-flex items-center text-sm font-medium text-[#7A8B7C] hover:text-stone-900 transition-colors mt-4"
+                  className="inline-flex items-center text-sm font-medium text-sage hover:text-stone-900 transition-colors mt-4"
                 >
                   {area.cta}
                   <span className="ml-1" aria-hidden="true">
@@ -209,7 +209,7 @@ export default function TecnologiaPage() {
           />
 
           <div>
-            <p className="mb-4 font-sans text-eyebrow uppercase tracking-wider text-[#7A8B7C]">
+            <p className="mb-4 font-sans text-eyebrow uppercase tracking-wider text-sage">
               EN PROFUNDIDAD / SISTEMAS INTELIGENTES
             </p>
             <h2 className="mb-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -221,7 +221,7 @@ export default function TecnologiaPage() {
             </p>
             <Link
               href="/articulos/tapa-inteligente"
-              className="mt-6 inline-flex items-center text-sm font-medium text-[#7A8B7C] transition-colors hover:text-stone-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
+              className="mt-6 inline-flex items-center text-sm font-medium text-sage transition-colors hover:text-stone-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
             >
               LEER ARTÍCULO
               <span className="ml-1" aria-hidden="true">
@@ -259,14 +259,14 @@ export default function TecnologiaPage() {
                   </div>
 
                   <div className="mb-4 flex flex-wrap items-center gap-x-3 gap-y-2">
-                    <span className="font-sans text-eyebrow uppercase text-stone-500">
+                    <span className="font-sans text-eyebrow uppercase text-ink-muted">
                       {article.category}
                     </span>
                     <span
                       className="h-px w-4 bg-stone-300"
                       aria-hidden="true"
                     />
-                    <span className="font-sans text-caption text-stone-500">
+                    <span className="font-sans text-caption text-ink-muted">
                       {article.date}
                     </span>
                   </div>

@@ -127,7 +127,7 @@ export default function BanoEspanolAdaptacionesPage() {
       {/* 1. Hero del artículo: mismo encuadre editorial que las otras guías. */}
       <section className="flex h-[40vh] min-h-[340px] items-center justify-center bg-stone-100 px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-4 text-eyebrow uppercase text-stone-500">
+          <p className="mb-4 text-eyebrow uppercase text-ink-muted">
             Guía práctica · Sui Magazine
           </p>
           <h1 className="mb-4 text-balance font-serif text-h1 tracking-tight text-stone-900">
@@ -197,7 +197,7 @@ export default function BanoEspanolAdaptacionesPage() {
                 className="flex gap-5 border-t border-stone-200 pt-8 first:border-t-0 first:pt-0"
               >
                 <span
-                  className="flex-none font-serif text-lg leading-none text-stone-400"
+                  className="flex-none font-serif text-lg leading-none text-ink-muted"
                   aria-hidden="true"
                 >
                   {String(index + 1).padStart(2, "0")}

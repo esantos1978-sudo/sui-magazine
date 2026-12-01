@@ -152,7 +152,7 @@ function StepsList({ steps }: { steps: InstallStep[] }) {
           className="flex gap-5 border-t border-stone-200 pt-8 first:border-t-0 first:pt-0"
         >
           <span
-            className="flex-none font-serif text-lg leading-none text-stone-400"
+            className="flex-none font-serif text-lg leading-none text-ink-muted"
             aria-hidden="true"
           >
             {String(index + 1).padStart(2, "0")}
@@ -178,7 +178,7 @@ export default function GuiaInstalacionPage() {
       {/* 1. Hero del artículo: misma calma editorial, algo más bajo. */}
       <section className="flex h-[40vh] min-h-[340px] items-center justify-center bg-stone-100 px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-4 text-eyebrow uppercase text-stone-500">
+          <p className="mb-4 text-eyebrow uppercase text-ink-muted">
             Guía práctica · Sui Magazine
           </p>
           <h1 className="mb-4 text-balance font-serif text-h1 tracking-tight text-stone-900">
@@ -208,7 +208,7 @@ export default function GuiaInstalacionPage() {
         <h2 className="mb-6 text-balance font-serif text-h2 tracking-tight text-stone-900">
           Instalación de un accesorio mecánico (Bidé no eléctrico)
         </h2>
-        <p className="mb-8 font-sans text-caption text-stone-500">
+        <p className="mb-8 font-sans text-caption text-ink-muted">
           Nivel: Principiante · Tiempo: 15-20 minutos
         </p>
 
@@ -229,7 +229,7 @@ export default function GuiaInstalacionPage() {
           <h2 className="mb-6 text-balance font-serif text-h2 tracking-tight text-stone-900">
             Instalación de un asiento inteligente (Washlet)
           </h2>
-          <p className="mb-8 font-sans text-caption text-stone-500">
+          <p className="mb-8 font-sans text-caption text-ink-muted">
             Nivel: Principiante-Medio · Tiempo: 30-45 minutos
           </p>
 
@@ -251,7 +251,7 @@ export default function GuiaInstalacionPage() {
         <h2 className="mb-6 text-balance font-serif text-h2 tracking-tight text-stone-900">
           Instalación de un inodoro completo
         </h2>
-        <p className="mb-8 font-sans text-caption text-stone-500">
+        <p className="mb-8 font-sans text-caption text-ink-muted">
           Nivel: Profesional recomendado
         </p>
 
@@ -291,7 +291,7 @@ export default function GuiaInstalacionPage() {
                 className="flex gap-5 border-t border-stone-200 pt-6 first:border-t-0 first:pt-0"
               >
                 <span
-                  className="flex-none font-serif text-lg leading-none text-stone-400"
+                  className="flex-none font-serif text-lg leading-none text-ink-muted"
                   aria-hidden="true"
                 >
                   {String(index + 1).padStart(2, "0")}

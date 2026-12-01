@@ -136,7 +136,7 @@ export default function MejoresBidesPresupuestoPage() {
       {/* 1. Hero del artículo: mismo ritmo que la guía de instalación. */}
       <section className="flex h-[40vh] min-h-[340px] items-center justify-center bg-stone-100 px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-4 text-eyebrow uppercase text-stone-500">
+          <p className="mb-4 text-eyebrow uppercase text-ink-muted">
             Guía de compra · Sui Magazine
           </p>
           <h1 className="mb-4 text-balance font-serif text-h1 tracking-tight text-stone-900">
@@ -167,13 +167,13 @@ export default function MejoresBidesPresupuestoPage() {
             index === 0 ? "" : " border-t border-stone-200 pt-12"
           }`}
         >
-          <p className="mb-3 text-eyebrow uppercase text-stone-400">
+          <p className="mb-3 text-eyebrow uppercase text-ink-muted">
             Franja {String(index + 1).padStart(2, "0")}
           </p>
           <h2 className="mb-2 font-serif text-h2 tracking-tight text-stone-900">
             {tier.price}
           </h2>
-          <p className="mb-6 font-sans italic text-stone-500">
+          <p className="mb-6 font-sans italic text-ink-muted">
             {tier.concept}
           </p>
 
@@ -182,7 +182,7 @@ export default function MejoresBidesPresupuestoPage() {
           </p>
 
           <p className="mb-6 font-sans leading-relaxed text-stone-700">
-            <span className="text-stone-500">Mejor opción: </span>
+            <span className="text-ink-muted">Mejor opción: </span>
             <strong className="font-bold text-stone-900">{tier.best}</strong>
             {tier.bestDetail ? <> {tier.bestDetail}</> : null}
           </p>

@@ -99,13 +99,13 @@ export default function TapaInteligentePage() {
         />
         <div className="absolute inset-0 bg-stone-950/60" aria-hidden="true" />
         <div className="relative mx-auto max-w-3xl text-center">
-          <p className="mb-4 font-sans text-eyebrow uppercase text-stone-300">
+          <p className="mb-4 font-sans text-eyebrow uppercase text-hero-ink">
             Análisis en profundidad · Sui Magazine
           </p>
           <h1 className="mb-4 text-balance font-serif text-h1 tracking-tight text-white">
             La Tapa Inteligente: Transformar tu baño sin obras
           </h1>
-          <p className="mx-auto max-w-2xl font-sans text-body-lg text-stone-200">
+          <p className="mx-auto max-w-2xl font-sans text-body-lg text-hero-ink">
             El equilibrio perfecto entre confort y practicidad. Por qué cada vez
             más hogares españoles eligen esta opción.
           </p>

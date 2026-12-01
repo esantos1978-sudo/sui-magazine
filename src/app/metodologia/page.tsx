@@ -69,7 +69,7 @@ export default function MetodologiaPage() {
           className={`px-6 py-24 ${index % 2 === 0 ? "bg-white" : "bg-stone-50"}`}
         >
           <div className="mx-auto max-w-3xl">
-            <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+            <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
               {block.eyebrow}
             </p>
             <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">

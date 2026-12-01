@@ -42,14 +42,14 @@ export default function InnovacionPage() {
         <div className="absolute inset-0 bg-stone-950/60" aria-hidden="true" />
 
         <div className="relative mx-auto max-w-3xl text-center">
-          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-stone-300">
+          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-hero-ink">
             Tecnología / Innovación
           </p>
           <h1 className="font-serif text-3xl md:text-5xl tracking-tight text-white text-balance mb-6">
             Del washlet al baño inteligente: la evolución de una revolución
             silenciosa
           </h1>
-          <p className="text-lg md:text-xl text-stone-200 leading-relaxed italic text-balance">
+          <p className="text-lg md:text-xl text-hero-ink leading-relaxed italic text-balance">
             De los primeros sistemas de lavado electrónico a los inodoros
             inteligentes contemporáneos, la tecnología japonesa ha transformado
             uno de los objetos más cotidianos del hogar.
@@ -116,35 +116,35 @@ export default function InnovacionPage() {
             </p>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 text-body-lg text-stone-600 leading-relaxed">
               <li className="flex items-start">
-                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#7A8B7C]"></span>
+                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sage"></span>
                 Regulación de la temperatura del agua.
               </li>
               <li className="flex items-start">
-                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#7A8B7C]"></span>
+                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sage"></span>
                 Ajuste de la posición y presión del lavado.
               </li>
               <li className="flex items-start">
-                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#7A8B7C]"></span>
+                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sage"></span>
                 Asientos calefactados.
               </li>
               <li className="flex items-start">
-                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#7A8B7C]"></span>
+                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sage"></span>
                 Secado mediante aire templado.
               </li>
               <li className="flex items-start">
-                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#7A8B7C]"></span>
+                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sage"></span>
                 Sistemas automáticos de limpieza.
               </li>
               <li className="flex items-start">
-                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#7A8B7C]"></span>
+                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sage"></span>
                 Sensores de presencia.
               </li>
               <li className="flex items-start">
-                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#7A8B7C]"></span>
+                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sage"></span>
                 Apertura y cierre motorizados.
               </li>
               <li className="flex items-start">
-                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#7A8B7C]"></span>
+                <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sage"></span>
                 Mandos a distancia y memorias de usuario.
               </li>
             </ul>
@@ -219,7 +219,7 @@ export default function InnovacionPage() {
             </p>
           </section>
 
-          <section className="bg-stone-50 p-8 md:p-12 rounded-sm border-l-4 border-[#7A8B7C]">
+          <section className="bg-stone-50 p-8 md:p-12 rounded-sm border-l-4 border-sage">
             <h2 className="font-serif text-2xl md:text-3xl tracking-tight text-stone-900 mb-4">
               Una revolución que continúa
             </h2>
@@ -264,7 +264,7 @@ export default function InnovacionPage() {
             </Link>
             <Link
               href="/tecnologia"
-              className="px-6 py-3 bg-[#7A8B7C] text-white hover:bg-[#6a7b6c] transition-colors rounded-sm text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              className="px-6 py-3 bg-sage text-white hover:bg-sage-deep transition-colors rounded-sm text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
             >
               ← Volver a Tecnología
             </Link>

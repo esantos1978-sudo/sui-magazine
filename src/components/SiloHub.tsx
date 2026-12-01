@@ -72,7 +72,7 @@ export default function SiloHub({
       <section className="bg-stone-50 px-6 py-24">
         <div className="mx-auto max-w-3xl">
           <div
-            className="mb-10 h-px w-12 bg-[#7A8B7C]"
+            className="mb-10 h-px w-12 bg-sage"
             aria-hidden="true"
           />
           <div className="space-y-6 font-sans text-body-lg leading-relaxed text-stone-700">
@@ -87,7 +87,7 @@ export default function SiloHub({
       <section className="bg-white px-6 py-24">
         <div className="mx-auto max-w-5xl">
           <div className="mb-14 max-w-2xl">
-            <p className="font-sans text-eyebrow uppercase text-stone-500">
+            <p className="font-sans text-eyebrow uppercase text-ink-muted">
               Recorridos del silo
             </p>
             <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -104,10 +104,10 @@ export default function SiloHub({
               <article key={subcategory.href} className="group h-full">
                 <Link
                   href={subcategory.href}
-                  className="flex h-full flex-col border-t border-stone-300 pt-6 transition-colors hover:border-[#7A8B7C] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
+                  className="flex h-full flex-col border-t border-stone-300 pt-6 transition-colors hover:border-sage focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
                 >
                   <span
-                    className="font-serif text-3xl text-stone-300 transition-colors group-hover:text-[#7A8B7C]"
+                    className="font-serif text-3xl text-ink-muted transition-colors group-hover:text-sage"
                     aria-hidden="true"
                   >
                     {String(index + 1).padStart(2, "0")}
@@ -134,7 +134,7 @@ export default function SiloHub({
         <section id="lecturas" className="bg-stone-50 px-6 py-24">
           <div className="mx-auto max-w-5xl">
             <div className="mb-14 border-b border-stone-300 pb-6">
-              <p className="font-sans text-eyebrow uppercase text-stone-500">
+              <p className="font-sans text-eyebrow uppercase text-ink-muted">
                 {readingsEyebrow}
               </p>
               <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -159,7 +159,7 @@ export default function SiloHub({
                         className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-105"
                       />
                     </div>
-                    <p className="font-sans text-eyebrow uppercase text-stone-500">
+                    <p className="font-sans text-eyebrow uppercase text-ink-muted">
                       {article.category}
                     </p>
                     <h3 className="mb-3 mt-4 text-balance font-serif text-h3 tracking-tight text-stone-900 transition-colors group-hover:text-stone-600">
@@ -184,10 +184,10 @@ export default function SiloHub({
         <section className="bg-stone-100 px-6 py-24">
           <div className="mx-auto max-w-2xl text-center">
             <div
-              className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+              className="mx-auto mb-8 h-px w-12 bg-sage"
               aria-hidden="true"
             />
-            <p className="font-sans text-eyebrow uppercase text-stone-500">
+            <p className="font-sans text-eyebrow uppercase text-ink-muted">
               {cta.eyebrow}
             </p>
             <h2 className="mb-6 mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">

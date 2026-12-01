@@ -44,13 +44,13 @@ export default function SostenibilidadPage() {
         <div className="absolute inset-0 bg-stone-950/60" aria-hidden="true" />
 
         <div className="relative mx-auto max-w-3xl text-center">
-          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-stone-300">
+          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-hero-ink">
             Tecnología / Sostenibilidad
           </p>
           <h1 className="font-serif text-3xl md:text-5xl tracking-tight text-white text-balance mb-6">
             El verdadero impacto ambiental de los inodoros inteligentes
           </h1>
-          <p className="text-lg md:text-xl text-stone-200 leading-relaxed italic text-balance">
+          <p className="text-lg md:text-xl text-hero-ink leading-relaxed italic text-balance">
             Menos papel higiénico, pero también consumo de agua, electricidad y
             nuevos componentes electrónicos. Analizamos las variables que
             determinan la sostenibilidad de estos sistemas.
@@ -129,7 +129,7 @@ export default function SostenibilidadPage() {
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 text-body-lg text-stone-600 leading-relaxed mb-6">
               {["Sistemas de calentamiento del agua.", "Asientos calefactados.", "Secadores de aire.", "Sensores.", "Motores de apertura y cierre.", "Sistemas de control electrónico."].map((item) => (
                 <li key={item} className="flex items-start">
-                  <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#7A8B7C]"></span>
+                  <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sage"></span>
                   {item}
                 </li>
               ))}
@@ -217,7 +217,7 @@ export default function SostenibilidadPage() {
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 text-body-lg text-stone-600 leading-relaxed mb-6">
               {["Cantidad de papel sustituida.", "Agua utilizada por lavado.", "Consumo eléctrico.", "Frecuencia de utilización.", "Durabilidad del producto.", "Impacto de fabricación.", "Posibilidades de reparación."].map((item) => (
                 <li key={item} className="flex items-start">
-                  <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-[#7A8B7C]"></span>
+                  <span className="mr-3 mt-1.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-sage"></span>
                   {item}
                 </li>
               ))}
@@ -231,7 +231,7 @@ export default function SostenibilidadPage() {
             </p>
           </section>
 
-          <section className="bg-stone-50 p-8 md:p-12 rounded-sm border-l-4 border-[#7A8B7C]">
+          <section className="bg-stone-50 p-8 md:p-12 rounded-sm border-l-4 border-sage">
             <h2 className="font-serif text-2xl md:text-3xl tracking-tight text-stone-900 mb-4">
               Hacia una innovación más responsable
             </h2>
@@ -278,7 +278,7 @@ export default function SostenibilidadPage() {
             </Link>
             <Link
               href="/tecnologia"
-              className="px-6 py-3 bg-[#7A8B7C] text-white hover:bg-[#6a7b6c] transition-colors rounded-sm text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              className="px-6 py-3 bg-sage text-white hover:bg-sage-deep transition-colors rounded-sm text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
             >
               ← Volver a Tecnología
             </Link>

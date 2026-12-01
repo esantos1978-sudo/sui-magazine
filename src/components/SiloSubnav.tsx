@@ -22,7 +22,7 @@ export default function SiloSubnav({ siloId }: SiloSubnavProps) {
       className="border-b border-stone-200 bg-white"
     >
       <div className="mx-auto flex max-w-5xl flex-col gap-3 px-6 py-5 md:flex-row md:items-baseline md:gap-8">
-        <p className="shrink-0 font-sans text-eyebrow uppercase text-stone-500">
+        <p className="shrink-0 font-sans text-eyebrow uppercase text-ink-muted">
           En este silo
         </p>
         <ul className="flex flex-wrap gap-x-5 gap-y-2">

@@ -293,16 +293,16 @@ export default function GuiaPage() {
         <div className="absolute inset-0 bg-stone-950/60" aria-hidden="true" />
         <div className="relative mx-auto max-w-3xl text-center">
           <div
-            className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mb-8 h-px w-12 bg-sage"
             aria-hidden="true"
           ></div>
-          <p className="mb-6 text-eyebrow uppercase tracking-wider text-stone-300">
+          <p className="mb-6 text-eyebrow uppercase tracking-wider text-hero-ink">
             Guía · Sui Magazine
           </p>
           <h1 className="text-balance font-serif text-h1 tracking-tight text-white">
             La Guía Esencial
           </h1>
-          <p className="mx-auto mt-4 max-w-xl font-sans text-body-lg text-stone-200">
+          <p className="mx-auto mt-4 max-w-xl font-sans text-body-lg text-hero-ink">
             Todo lo que necesitas saber sobre los inodoros inteligentes
             japoneses
           </p>
@@ -328,7 +328,7 @@ export default function GuiaPage() {
         {/* Pull quote: la revolución silenciosa del dispositivo. */}
         <div className="mx-auto max-w-3xl py-20 text-center">
           <div
-            className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mb-8 h-px w-12 bg-sage"
             aria-hidden="true"
           ></div>
           <blockquote className="text-balance font-serif text-3xl italic leading-tight text-stone-800 md:text-4xl">
@@ -337,7 +337,7 @@ export default function GuiaPage() {
             cotidianos del ser humano.”
           </blockquote>
           <div
-            className="mx-auto mt-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mt-8 h-px w-12 bg-sage"
             aria-hidden="true"
           ></div>
         </div>
@@ -348,7 +348,7 @@ export default function GuiaPage() {
         <div className="mx-auto max-w-3xl">
           <div className="mb-8 flex flex-col gap-2 md:flex-row md:items-center md:gap-4">
             <span
-              className="font-serif text-4xl text-[#7A8B7C]"
+              className="font-serif text-4xl text-sage"
               aria-hidden="true"
             >
               01
@@ -402,7 +402,7 @@ export default function GuiaPage() {
         <div className="relative z-10 flex h-full items-center justify-end px-6 md:px-16">
           <div className="max-w-md md:max-w-[14rem] lg:max-w-[18rem] xl:max-w-md">
             <div
-              className="mb-6 h-px w-12 bg-[#7A8B7C]"
+              className="mb-6 h-px w-12 bg-sage"
               aria-hidden="true"
             ></div>
             <blockquote className="text-balance font-serif text-2xl italic leading-tight text-stone-800 md:text-3xl">
@@ -418,7 +418,7 @@ export default function GuiaPage() {
         <div className="mx-auto max-w-5xl">
           <div className="mb-16 flex flex-col gap-2 md:flex-row md:items-center md:gap-4">
             <span
-              className="font-serif text-4xl text-[#7A8B7C]"
+              className="font-serif text-4xl text-sage"
               aria-hidden="true"
             >
               02
@@ -440,7 +440,7 @@ export default function GuiaPage() {
             <div key={format.number} className="mb-20 last:mb-0">
               <div className="mb-8 flex flex-col gap-2 md:flex-row md:items-center md:gap-4">
                 <span
-                  className="font-serif text-3xl text-[#7A8B7C]"
+                  className="font-serif text-3xl text-sage"
                   aria-hidden="true"
                 >
                   {format.number}
@@ -470,7 +470,7 @@ export default function GuiaPage() {
                 {format.cards.map((card) => (
                   <div
                     key={card.title}
-                    className="rounded-sm border border-stone-200 bg-white p-8 transition-all duration-300 hover:border-[#7A8B7C] hover:shadow-sm"
+                    className="rounded-sm border border-stone-200 bg-white p-8 transition-all duration-300 hover:border-sage hover:shadow-sm"
                   >
                     <h4 className="mb-4 font-serif text-xl text-stone-900">
                       {card.title}
@@ -495,7 +495,12 @@ export default function GuiaPage() {
               con las diferencias clave en el mercado español actual:
             </p>
 
-            <div className="overflow-x-auto rounded-sm border border-stone-200 bg-white">
+            <div
+              className="overflow-x-auto rounded-sm border border-stone-200 bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
+              role="region"
+              aria-label="Comparativa de los tres formatos de inodoro inteligente"
+              tabIndex={0}
+            >
               <table className="w-full min-w-[880px] border-collapse">
                 <caption className="sr-only">
                   Comparativa de los tres formatos de inodoro inteligente:
@@ -503,7 +508,7 @@ export default function GuiaPage() {
                   instalación, funcionalidades principales y perfil ideal
                 </caption>
                 <thead>
-                  <tr className="border-b-2 border-[#7A8B7C]">
+                  <tr className="border-b-2 border-sage">
                     {comparisonColumns.map((column) => (
                       <th
                         key={column}
@@ -549,7 +554,7 @@ export default function GuiaPage() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-3 font-sans text-caption text-stone-500 md:hidden">
+            <p className="mt-3 font-sans text-caption text-ink-muted md:hidden">
               Desliza horizontalmente para ver todas las columnas →
             </p>
           </div>
@@ -561,7 +566,7 @@ export default function GuiaPage() {
         <div className="mx-auto max-w-2xl">
           <div className="mb-8 flex flex-col items-center gap-2 md:flex-row md:justify-center md:gap-4">
             <span
-              className="font-serif text-4xl text-[#7A8B7C]"
+              className="font-serif text-4xl text-sage"
               aria-hidden="true"
             >
               03
@@ -604,7 +609,7 @@ export default function GuiaPage() {
           <div className="mt-12 text-center">
             <Link
               href="/articulos/guia-instalacion"
-              className="inline-block border-b border-[#7A8B7C]/30 pb-1 font-sans text-sm text-stone-700 transition hover:border-[#7A8B7C] hover:text-[#7A8B7C]"
+              className="inline-block border-b border-sage/30 pb-1 font-sans text-sm text-stone-700 transition hover:border-sage hover:text-sage"
             >
               Leer la guía completa de instalación paso a paso →
             </Link>
@@ -617,7 +622,7 @@ export default function GuiaPage() {
         <div className="mx-auto max-w-3xl">
           <div className="mb-8 flex flex-col gap-2 md:flex-row md:items-center md:gap-4">
             <span
-              className="font-serif text-4xl text-[#7A8B7C]"
+              className="font-serif text-4xl text-sage"
               aria-hidden="true"
             >
               04
@@ -631,10 +636,10 @@ export default function GuiaPage() {
             {reasons.map((reason, index) => (
               <li
                 key={reason.title}
-                className="flex gap-5 border-t border-[#7A8B7C]/30 pt-8 first:border-t-0 first:pt-0"
+                className="flex gap-5 border-t border-sage/30 pt-8 first:border-t-0 first:pt-0"
               >
                 <span
-                  className="flex-none font-serif text-lg leading-none text-[#7A8B7C]"
+                  className="flex-none font-serif text-lg leading-none text-sage-light"
                   aria-hidden="true"
                 >
                   {String(index + 1).padStart(2, "0")}
@@ -655,7 +660,7 @@ export default function GuiaPage() {
         {/* Pull quote: dignidad, privacidad y autonomía. */}
         <div className="mx-auto max-w-3xl py-20 text-center">
           <div
-            className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mb-8 h-px w-12 bg-sage"
             aria-hidden="true"
           ></div>
           <blockquote className="text-balance font-serif text-3xl italic leading-tight text-stone-100 md:text-4xl">
@@ -664,7 +669,7 @@ export default function GuiaPage() {
             dependencia.”
           </blockquote>
           <div
-            className="mx-auto mt-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mt-8 h-px w-12 bg-sage"
             aria-hidden="true"
           ></div>
         </div>
@@ -675,7 +680,7 @@ export default function GuiaPage() {
         <div className="mx-auto max-w-6xl">
           <div className="mx-auto flex max-w-2xl flex-col items-center gap-2 md:flex-row md:justify-center md:gap-4">
             <span
-              className="font-serif text-4xl text-[#7A8B7C]"
+              className="font-serif text-4xl text-sage"
               aria-hidden="true"
             >
               05
@@ -694,7 +699,7 @@ export default function GuiaPage() {
             {advantages.map((advantage) => (
               <article
                 key={advantage.title}
-                className="rounded-sm border border-stone-200 bg-white p-8 transition-all duration-300 hover:border-[#7A8B7C] hover:shadow-sm"
+                className="rounded-sm border border-stone-200 bg-white p-8 transition-all duration-300 hover:border-sage hover:shadow-sm"
               >
                 <span className="text-2xl" aria-hidden="true">
                   {advantage.icon}
@@ -709,7 +714,7 @@ export default function GuiaPage() {
             ))}
           </div>
 
-          <p className="mx-auto mt-8 max-w-2xl text-center font-sans text-caption text-stone-500">
+          <p className="mx-auto mt-8 max-w-2xl text-center font-sans text-caption text-ink-muted">
             La información de esta guía es divulgativa y no sustituye la
             consulta con un profesional de la salud.
           </p>
@@ -724,7 +729,7 @@ export default function GuiaPage() {
         <div className="mx-auto max-w-5xl">
           <div className="mb-14 flex flex-col gap-2 md:flex-row md:items-center md:gap-4">
             <span
-              className="font-serif text-4xl text-[#7A8B7C]"
+              className="font-serif text-4xl text-sage"
               aria-hidden="true"
             >
               06
@@ -757,7 +762,7 @@ export default function GuiaPage() {
             ))}
           </div>
 
-          <p className="mt-10 font-sans text-caption text-stone-500">
+          <p className="mt-10 font-sans text-caption text-ink-muted">
             Sigue siempre el manual del fabricante: los programas y los filtros
             varían según el modelo y la dureza del agua de tu zona.
           </p>
@@ -768,7 +773,7 @@ export default function GuiaPage() {
       <section className="bg-stone-50 px-6 py-24 text-center">
         <div className="mx-auto max-w-xl">
           <div
-            className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mb-8 h-px w-12 bg-sage"
             aria-hidden="true"
           ></div>
           <h2 className="text-balance text-h2 tracking-tight text-stone-900">
@@ -776,7 +781,7 @@ export default function GuiaPage() {
           </h2>
           <Link
             href="/seleccion"
-            className="mt-8 inline-block border border-[#7A8B7C] px-6 py-3 text-sm font-medium tracking-wide text-stone-900 transition hover:bg-[#7A8B7C] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#7A8B7C]"
+            className="mt-8 inline-block border border-sage px-6 py-3 text-sm font-medium tracking-wide text-stone-900 transition hover:bg-sage hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sage"
           >
             Ver nuestra selección
           </Link>

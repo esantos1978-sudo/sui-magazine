@@ -95,13 +95,13 @@ export default function BienestarPage() {
         />
         <div className="absolute inset-0 bg-stone-950/60" aria-hidden="true" />
         <div className="relative mx-auto max-w-3xl text-center">
-          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-stone-300">
+          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-hero-ink">
             SUI MAGAZINE / BIENESTAR
           </p>
           <h1 className="font-serif text-3xl md:text-5xl tracking-tight text-white text-balance mb-6">
             El baño como gesto de cuidado.
           </h1>
-          <p className="text-lg md:text-xl text-stone-200 leading-relaxed italic text-balance">
+          <p className="text-lg md:text-xl text-hero-ink leading-relaxed italic text-balance">
             La tecnología encuentra su verdadero valor cuando se adapta a las
             personas. Exploramos cómo la innovación aplicada a la higiene puede
             favorecer la autonomía, preservar la intimidad y facilitar el
@@ -113,7 +113,7 @@ export default function BienestarPage() {
       {/* INTRODUCCIÓN EDITORIAL */}
       <section className="px-6 py-16 md:py-24">
         <div className="mx-auto max-w-3xl">
-          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-[#7A8B7C]">
+          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-sage">
             Introducción
           </p>
           <h2 className="font-serif text-2xl md:text-3xl tracking-tight text-stone-900 mb-6">
@@ -138,7 +138,7 @@ export default function BienestarPage() {
       {/* GRID DE ARTÍCULOS */}
       <section className="bg-stone-50 px-6 py-16 md:py-24">
         <div className="mx-auto max-w-5xl">
-          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-[#7A8B7C] text-center">
+          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-sage text-center">
             Explorar
           </p>
           <h2 className="font-serif text-2xl md:text-3xl tracking-tight text-stone-900 mb-12 text-center">
@@ -150,12 +150,12 @@ export default function BienestarPage() {
               <Link
                 key={article.number}
                 href={article.href}
-                className="group block bg-white p-8 rounded-sm border border-stone-200 hover:border-[#7A8B7C] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
+                className="group block bg-white p-8 rounded-sm border border-stone-200 hover:border-sage transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
               >
-                <p className="text-xs font-medium uppercase tracking-widest text-[#7A8B7C] mb-2">
+                <p className="text-xs font-medium uppercase tracking-widest text-sage mb-2">
                   {article.number} / {article.category}
                 </p>
-                <h3 className="font-serif text-xl text-stone-900 mb-3 group-hover:text-[#7A8B7C] transition-colors">
+                <h3 className="font-serif text-xl text-stone-900 mb-3 group-hover:text-sage transition-colors">
                   {article.title}
                 </h3>
                 <p className="text-sm text-stone-600 leading-relaxed">
@@ -191,7 +191,7 @@ export default function BienestarPage() {
             </Link>
             <Link
               href="/"
-              className="px-6 py-3 bg-[#7A8B7C] text-white hover:bg-[#6a7b6c] transition-colors rounded-sm text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              className="px-6 py-3 bg-sage text-white hover:bg-sage-deep transition-colors rounded-sm text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
             >
               ← Volver a la Home
             </Link>

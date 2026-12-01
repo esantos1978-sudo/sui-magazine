@@ -75,7 +75,7 @@ export default function SobreElMagazinePage() {
       {/* 2. Misión editorial y pull quote. */}
       <section className="bg-white px-6 py-24">
         <div className="mx-auto max-w-3xl">
-          <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+          <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
             01 · Nuestra razón de ser
           </p>
           <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -88,11 +88,11 @@ export default function SobreElMagazinePage() {
           </div>
 
           <blockquote className="mt-14 border-t border-stone-200 pt-10">
-            <div className="h-px w-12 bg-[#7A8B7C]" aria-hidden="true" />
+            <div className="h-px w-12 bg-sage" aria-hidden="true" />
             <p className="mt-8 text-balance font-serif text-3xl italic leading-tight text-stone-800 md:text-4xl">
               “No vendemos productos. Ofrecemos criterio.”
             </p>
-            <div className="mt-8 h-px w-12 bg-[#7A8B7C]" aria-hidden="true" />
+            <div className="mt-8 h-px w-12 bg-sage" aria-hidden="true" />
           </blockquote>
         </div>
       </section>
@@ -101,7 +101,7 @@ export default function SobreElMagazinePage() {
       <section className="bg-stone-50 px-6 py-24">
         <div className="mx-auto max-w-5xl">
           <div className="max-w-3xl">
-            <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+            <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
               02 · Quién lo hace posible
             </p>
             <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">

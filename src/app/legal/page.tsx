@@ -73,7 +73,7 @@ export default function LegalPage() {
       {/* 2. Titularidad y datos de contacto legal. */}
       <section className="bg-white px-6 py-24">
         <div className="mx-auto max-w-3xl">
-          <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+          <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
             01 · Titularidad
           </p>
           <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -92,7 +92,7 @@ export default function LegalPage() {
                 key={detail.label}
                 className="grid grid-cols-1 gap-1 py-4 sm:grid-cols-[180px_1fr] sm:gap-6"
               >
-                <dt className="font-sans text-sm font-medium text-stone-500">
+                <dt className="font-sans text-sm font-medium text-ink-muted">
                   {detail.label}
                 </dt>
                 <dd className="font-sans text-body-base leading-relaxed text-stone-900">
@@ -111,7 +111,7 @@ export default function LegalPage() {
             ))}
           </dl>
 
-          <p className="mt-6 font-sans text-caption leading-relaxed text-stone-500">
+          <p className="mt-6 font-sans text-caption leading-relaxed text-ink-muted">
             Los campos entre corchetes deben completarse con los datos
             societarios definitivos antes de la publicación.
           </p>
@@ -121,7 +121,7 @@ export default function LegalPage() {
       {/* 3. Privacidad, datos y cookies. */}
       <section className="bg-stone-50 px-6 py-24">
         <div className="mx-auto max-w-3xl">
-          <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+          <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
             02 · Tus datos
           </p>
           <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -135,7 +135,7 @@ export default function LegalPage() {
           <ul className="mt-8 space-y-4 font-sans text-body-base leading-relaxed text-stone-700">
             {privacyPoints.map((point) => (
               <li key={point} className="flex gap-3">
-                <span className="text-[#7A8B7C]" aria-hidden="true">
+                <span className="text-sage" aria-hidden="true">
                   →
                 </span>
                 <span>{point}</span>
@@ -159,7 +159,7 @@ export default function LegalPage() {
       {/* 4. Derechos de autor y uso de marcas. */}
       <section className="bg-white px-6 py-24">
         <div className="mx-auto max-w-3xl">
-          <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+          <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
             03 · Contenido
           </p>
           <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -170,7 +170,7 @@ export default function LegalPage() {
               <p key={paragraph}>{paragraph}</p>
             ))}
           </div>
-          <p className="mt-10 border-t border-stone-200 pt-6 font-sans text-caption leading-relaxed text-stone-500">
+          <p className="mt-10 border-t border-stone-200 pt-6 font-sans text-caption leading-relaxed text-ink-muted">
             Última revisión: octubre de 2026.
           </p>
         </div>

@@ -192,7 +192,7 @@ export default function SeleccionPage() {
       {/* 1. Hero de sección: fondo plano, misma calma editorial que la guía. */}
       <section className="flex h-[50vh] min-h-[380px] items-center justify-center bg-stone-100 px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-6 text-eyebrow uppercase text-stone-400">
+          <p className="mb-6 text-eyebrow uppercase text-ink-muted">
             Selección · Sui Magazine
           </p>
           <h1 className="text-balance font-serif text-h1 tracking-tight text-stone-900">
@@ -218,7 +218,7 @@ export default function SeleccionPage() {
               className="flex gap-5 border-t border-stone-200 pt-7 first:border-t-0 first:pt-0"
             >
               <span
-                className="flex-none font-serif text-lg leading-none text-stone-400"
+                className="flex-none font-serif text-lg leading-none text-ink-muted"
                 aria-hidden="true"
               >
                 {String(index + 1).padStart(2, "0")}
@@ -236,7 +236,7 @@ export default function SeleccionPage() {
 
       {/* 3. Ranking: una ficha editorial por modelo. */}
       <section className="mx-auto max-w-4xl px-6 py-10">
-        <p className="text-center text-eyebrow uppercase text-stone-400">
+        <p className="text-center text-eyebrow uppercase text-ink-muted">
           Ranking 2026
         </p>
         <h2 className="mb-16 mt-4 text-balance text-center font-serif text-h2 tracking-tight text-stone-900">
@@ -261,7 +261,7 @@ export default function SeleccionPage() {
 
               <div className="flex flex-col gap-5 sm:flex-row sm:gap-8">
                 <span
-                  className="flex-none font-serif text-4xl leading-none text-stone-300 sm:w-16 sm:pt-1"
+                  className="flex-none font-serif text-4xl leading-none text-ink-muted sm:w-16 sm:pt-1"
                   aria-hidden="true"
                 >
                   {String(index + 1).padStart(2, "0")}
@@ -271,13 +271,13 @@ export default function SeleccionPage() {
                   <h3 className="font-serif text-h3 text-stone-900">
                     {product.name}
                   </h3>
-                  <p className="mb-6 mt-2 font-sans italic text-stone-500">
+                  <p className="mb-6 mt-2 font-sans italic text-ink-muted">
                     {product.tagline}
                   </p>
 
                   <dl className="grid grid-cols-1 gap-x-8 gap-y-5 border-y border-stone-200/80 py-6 sm:grid-cols-2">
                     <div>
-                      <dt className="text-eyebrow uppercase text-stone-400">
+                      <dt className="text-eyebrow uppercase text-ink-muted">
                         Tipo
                       </dt>
                       <dd className="mt-2 font-sans text-caption text-stone-700">
@@ -285,7 +285,7 @@ export default function SeleccionPage() {
                       </dd>
                     </div>
                     <div>
-                      <dt className="text-eyebrow uppercase text-stone-400">
+                      <dt className="text-eyebrow uppercase text-ink-muted">
                         Precio orientativo
                       </dt>
                       <dd className="mt-2 font-sans text-caption text-stone-700">
@@ -293,7 +293,7 @@ export default function SeleccionPage() {
                       </dd>
                     </div>
                     <div>
-                      <dt className="text-eyebrow uppercase text-stone-400">
+                      <dt className="text-eyebrow uppercase text-ink-muted">
                         Puntuación
                       </dt>
                       <dd className="mt-2 font-sans text-caption text-stone-700">

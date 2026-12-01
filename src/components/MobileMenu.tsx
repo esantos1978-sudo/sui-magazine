@@ -196,7 +196,7 @@ export default function MobileMenu({ items }: MobileMenuProps) {
           aria-label="Navegación principal"
           className="flex-1 overflow-y-auto overscroll-contain px-6 pb-12 pt-10"
         >
-          <p className="font-sans text-eyebrow uppercase tracking-[0.22em] text-stone-500">
+          <p className="font-sans text-eyebrow uppercase tracking-[0.22em] text-ink-muted">
             Secciones
           </p>
 
@@ -226,7 +226,7 @@ export default function MobileMenu({ items }: MobileMenuProps) {
                       className={`font-sans text-xs tabular-nums tracking-[0.22em] transition-colors duration-300 ${
                         active
                           ? "text-stone-900"
-                          : "text-stone-500 group-hover:text-stone-900"
+                          : "text-ink-muted group-hover:text-stone-900"
                       }`}
                     >
                       {String(index + 1).padStart(2, "0")}
@@ -242,7 +242,7 @@ export default function MobileMenu({ items }: MobileMenuProps) {
                     </span>
                     <span
                       aria-hidden="true"
-                      className={`ml-auto self-center font-sans text-sm text-stone-500 transition-all duration-300 ${
+                      className={`ml-auto self-center font-sans text-sm text-ink-muted transition-all duration-300 ${
                         active
                           ? "translate-x-0 opacity-100"
                           : "-translate-x-1 opacity-0 group-hover:translate-x-0 group-hover:opacity-100"
@@ -259,7 +259,7 @@ export default function MobileMenu({ items }: MobileMenuProps) {
 
         {/* Cierre de marca: el tagline del footer, sin competir con el índice. */}
         <div className="shrink-0 border-t border-stone-200 px-6 py-6">
-          <p className="font-sans text-eyebrow uppercase tracking-[0.22em] text-stone-500">
+          <p className="font-sans text-eyebrow uppercase tracking-[0.22em] text-ink-muted">
             Bienestar · Diseño · Higiene inteligente
           </p>
         </div>

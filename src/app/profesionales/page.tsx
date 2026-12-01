@@ -138,7 +138,7 @@ export default function ProfesionalesPage() {
       {/* 1. Hero de sección: enfoque institucional sin perder el aire editorial. */}
       <section className="flex h-[50vh] min-h-[400px] items-center justify-center bg-stone-100 px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-4 text-eyebrow uppercase text-stone-500">
+          <p className="mb-4 text-eyebrow uppercase text-ink-muted">
             Soluciones Profesionales · Sui Magazine
           </p>
           <h1 className="mb-4 text-balance font-serif text-h1 tracking-tight text-stone-900">
@@ -222,7 +222,12 @@ export default function ProfesionalesPage() {
           modelos de alta calidad-precio:
         </p>
 
-        <div className="overflow-x-auto">
+        <div
+          className="overflow-x-auto focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
+          role="region"
+          aria-label="Cálculo orientativo del retorno de la inversión anual"
+          tabIndex={0}
+        >
           <table className="w-full min-w-[640px] border-collapse">
             <caption className="sr-only">
               Cálculo orientativo del retorno de la inversión anual en un

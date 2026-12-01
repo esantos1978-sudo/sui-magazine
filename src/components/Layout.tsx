@@ -58,7 +58,7 @@ export default function Layout({ children }: LayoutProps) {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="font-sans text-sm uppercase tracking-wide text-stone-500 transition-colors duration-300 hover:text-stone-900"
+                    className="font-sans text-sm uppercase tracking-wide text-ink-muted transition-colors duration-300 hover:text-stone-900"
                   >
                     {item.label}
                   </Link>
@@ -88,13 +88,13 @@ export default function Layout({ children }: LayoutProps) {
                 El nuevo ritual de la higiene. Un magazine editorial sobre
                 washlets, bienestar y diseño del baño en España.
               </p>
-              <p className="mt-6 font-sans text-eyebrow uppercase tracking-[0.22em] text-stone-400">
+              <p className="mt-6 font-sans text-eyebrow uppercase tracking-[0.22em] text-ink-muted">
                 Bienestar · Diseño · Higiene inteligente
               </p>
             </div>
 
             <nav aria-label="Secciones del magazine">
-              <p className="font-sans text-eyebrow uppercase text-stone-500">
+              <p className="font-sans text-eyebrow uppercase text-ink-muted">
                 Secciones
               </p>
               <ul className="mt-5 space-y-3">
@@ -112,7 +112,7 @@ export default function Layout({ children }: LayoutProps) {
             </nav>
 
             <nav aria-label="Información institucional">
-              <p className="font-sans text-eyebrow uppercase text-stone-500">
+              <p className="font-sans text-eyebrow uppercase text-ink-muted">
                 Magazine
               </p>
               <ul className="mt-5 space-y-3">
@@ -130,12 +130,12 @@ export default function Layout({ children }: LayoutProps) {
             </nav>
           </div>
 
-          <div className="mt-14 flex flex-col gap-3 border-t border-stone-200 pt-6 text-xs tracking-wide text-stone-500 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-14 flex flex-col gap-3 border-t border-stone-200 pt-6 text-xs tracking-wide text-ink-muted sm:flex-row sm:items-center sm:justify-between">
             <p>
               © {new Date().getFullYear()} Sui Magazine. Todos los derechos
               reservados.
             </p>
-            <p className="uppercase tracking-[0.22em] text-stone-400">
+            <p className="uppercase tracking-[0.22em] text-ink-muted">
               España · es_ES
             </p>
           </div>

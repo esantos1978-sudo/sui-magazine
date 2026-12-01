@@ -72,10 +72,10 @@ export default function TotoBrandPage() {
             ← Directorio de marcas
           </Link>
           <div
-            className="mx-auto mb-8 mt-10 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mb-8 mt-10 h-px w-12 bg-sage"
             aria-hidden="true"
           ></div>
-          <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+          <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
             Marcas / Japón
           </p>
           <h1 className="mb-6 mt-4 text-balance font-serif text-h1 tracking-tight text-stone-900">
@@ -89,7 +89,7 @@ export default function TotoBrandPage() {
           <dl className="mx-auto mt-12 grid max-w-2xl grid-cols-2 gap-6 border-t border-stone-300 pt-8 text-left sm:grid-cols-4">
             {brandFacts.map((fact) => (
               <div key={fact.label}>
-                <dt className="font-sans text-eyebrow uppercase text-stone-500">
+                <dt className="font-sans text-eyebrow uppercase text-ink-muted">
                   {fact.label}
                 </dt>
                 <dd className="mt-2 font-serif text-lg text-stone-900">
@@ -115,13 +115,13 @@ export default function TotoBrandPage() {
                 className="object-contain"
               />
             </div>
-            <figcaption className="mt-4 font-sans text-caption text-stone-500">
+            <figcaption className="mt-4 font-sans text-caption text-ink-muted">
               NEOREST NX2, la pieza que resume la filosofía de la casa.
             </figcaption>
           </figure>
 
           <div>
-            <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+            <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
               La marca
             </p>
             <h2 className="mb-6 mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -146,7 +146,7 @@ export default function TotoBrandPage() {
                 integrada, silencio y una forma que no necesita explicarse.
               </p>
             </div>
-            <p className="mt-8 border-t border-stone-200 pt-6 font-sans text-caption text-stone-500">
+            <p className="mt-8 border-t border-stone-200 pt-6 font-sans text-caption text-ink-muted">
               Ficha editorial · Contenido elaborado por Sui Magazine con
               información pública del fabricante.
             </p>
@@ -157,7 +157,7 @@ export default function TotoBrandPage() {
       <section className="bg-stone-50 px-6 py-24">
         <div className="mx-auto grid max-w-5xl grid-cols-1 items-center gap-12 md:grid-cols-[1fr_0.85fr] md:gap-16">
           <div>
-            <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+            <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
               Tecnología
             </p>
             <h2 className="mb-6 mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -195,7 +195,7 @@ export default function TotoBrandPage() {
                 className="object-contain"
               />
             </div>
-            <figcaption className="mt-4 font-sans text-caption text-stone-500">
+            <figcaption className="mt-4 font-sans text-caption text-ink-muted">
               El Washlet trasladó el bidé del cuarto de baño al propio inodoro.
             </figcaption>
           </figure>
@@ -205,14 +205,14 @@ export default function TotoBrandPage() {
       <section className="mx-auto max-w-5xl px-6 py-24">
         <div className="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between md:gap-12">
           <div>
-            <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+            <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
               Selección editorial
             </p>
             <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
               Tres piezas clave
             </h2>
           </div>
-          <p className="max-w-sm font-sans text-caption leading-relaxed text-stone-500">
+          <p className="max-w-sm font-sans text-caption leading-relaxed text-ink-muted">
             Una lectura breve del catálogo. No es una comparativa: es la puerta
             de entrada a la marca.
           </p>
@@ -223,10 +223,14 @@ export default function TotoBrandPage() {
             <li
               key={product.id}
               id={product.id}
-              className="scroll-mt-24 border-t border-stone-300 pt-8 transition-colors hover:border-[#7A8B7C]"
+              className="scroll-mt-24 border-t border-stone-300 pt-8 transition-colors hover:border-sage"
             >
               <div className="grid grid-cols-1 gap-4 md:grid-cols-12 md:gap-8">
-                <p className="font-serif text-lg text-stone-400 md:col-span-1">
+                {/* Numeral ornamental: el orden ya lo aporta la lista (`<ol>`). */}
+                <p
+                  className="font-serif text-lg text-ink-muted md:col-span-1"
+                  aria-hidden="true"
+                >
                   {String(index + 1).padStart(2, "0")}
                 </p>
                 <h3 className="text-balance font-serif text-h3 tracking-tight text-stone-900 md:col-span-4">
@@ -236,7 +240,7 @@ export default function TotoBrandPage() {
                   <p className="font-sans text-body-base leading-relaxed text-stone-700">
                     {product.description}
                   </p>
-                  <p className="mt-4 flex items-start gap-3 font-sans text-sm text-[#7A8B7C]">
+                  <p className="mt-4 flex items-start gap-3 font-sans text-sm text-sage">
                     <span aria-hidden="true">→</span>
                     <span>{product.highlight}</span>
                   </p>

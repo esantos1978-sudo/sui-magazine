@@ -92,7 +92,7 @@ function SolutionCard({
   return (
     <Link
       href={href}
-      className="group flex h-full flex-col rounded-sm border border-stone-200 bg-white p-8 transition-all duration-300 hover:border-[#7A8B7C] hover:shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
+      className="group flex h-full flex-col rounded-sm border border-stone-200 bg-white p-8 transition-all duration-300 hover:border-sage hover:shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
     >
       <h3 className="font-serif text-h3 tracking-tight text-stone-900">
         {title}
@@ -125,7 +125,7 @@ export default function SolucionesPage() {
       <section className="bg-white px-6 py-24">
         <div className="mx-auto max-w-5xl">
           <div className="max-w-3xl">
-            <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+            <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
               01 · Personas
             </p>
             <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -151,7 +151,7 @@ export default function SolucionesPage() {
       <section className="bg-stone-50 px-6 py-24">
         <div className="mx-auto max-w-5xl">
           <div className="max-w-3xl">
-            <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+            <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
               02 · Vivienda
             </p>
             <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">

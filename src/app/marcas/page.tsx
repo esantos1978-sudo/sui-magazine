@@ -114,20 +114,22 @@ export default function MarcasPage() {
           quality={80}
           className="object-cover"
         />
-        <div className="absolute inset-0 bg-stone-950/50" aria-hidden="true" />
+        {/* Overlay al 60 %, igual que el resto de heroes del magazine: el 50 %
+            dejaba el texto sobre la imagen por debajo de 4.5:1 en zonas claras. */}
+        <div className="absolute inset-0 bg-stone-950/60" aria-hidden="true" />
 
         <div className="relative mx-auto max-w-3xl text-center">
           <div
-            className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mb-8 h-px w-12 bg-sage"
             aria-hidden="true"
           ></div>
-          <span className="text-eyebrow uppercase tracking-wider text-stone-300">
+          <span className="text-eyebrow uppercase tracking-wider text-hero-ink">
             Directorio
           </span>
           <h1 className="mb-6 mt-4 text-balance font-serif text-h1 tracking-tight text-white">
             Las Marcas
           </h1>
-          <p className="mx-auto max-w-2xl font-sans text-body-lg text-stone-200">
+          <p className="mx-auto max-w-2xl font-sans text-body-lg text-hero-ink">
             Los arquitectos de la revolución del baño. Desde los pioneros
             japoneses hasta los gigantes europeos y los nuevos disruptores
             tecnológicos.
@@ -144,20 +146,20 @@ export default function MarcasPage() {
             <article
               key={brand.id}
               id={brand.id}
-              className="group scroll-mt-24 border-t border-stone-300 pt-8 transition-colors hover:border-[#7A8B7C]"
+              className="group scroll-mt-24 border-t border-stone-300 pt-8 transition-colors hover:border-sage"
             >
               <div className="mb-6 flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
                 <h2 className="font-serif text-4xl tracking-tight text-stone-900 md:text-5xl">
                   {brand.name}
                 </h2>
-                <span className="text-eyebrow text-stone-500">
+                <span className="text-eyebrow text-ink-muted">
                   {brand.origin}
                 </span>
               </div>
               <p className="mb-6 font-sans text-body-base leading-relaxed text-stone-700">
                 {brand.description}
               </p>
-              <div className="flex items-center gap-2 font-sans text-sm text-[#7A8B7C] transition-colors group-hover:text-stone-900">
+              <div className="flex items-center gap-2 font-sans text-sm text-sage transition-colors group-hover:text-stone-900">
                 <span>Modelo icónico: {brand.iconicModel}</span>
                 <span aria-hidden="true">→</span>
               </div>

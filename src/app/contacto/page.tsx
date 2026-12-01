@@ -73,7 +73,7 @@ export default function ContactoPage() {
       <section className="bg-white px-6 py-24">
         <div className="mx-auto max-w-5xl">
           <div className="max-w-3xl">
-            <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-500">
+            <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
               Un canal para cada conversación
             </p>
             <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -91,10 +91,10 @@ export default function ContactoPage() {
             {contactChannels.map((channel) => (
               <article
                 key={channel.email}
-                className="flex h-full flex-col rounded-sm border border-stone-200 bg-white p-8 transition-all duration-300 hover:border-[#7A8B7C] hover:shadow-sm"
+                className="flex h-full flex-col rounded-sm border border-stone-200 bg-white p-8 transition-all duration-300 hover:border-sage hover:shadow-sm"
               >
                 <p
-                  className="font-serif text-lg leading-none text-[#7A8B7C]"
+                  className="font-serif text-lg leading-none text-sage"
                   aria-hidden="true"
                 >
                   {channel.number}
@@ -117,7 +117,7 @@ export default function ContactoPage() {
             ))}
           </div>
 
-          <p className="mt-12 max-w-3xl border-t border-stone-200 pt-6 font-sans text-caption leading-relaxed text-stone-500">
+          <p className="mt-12 max-w-3xl border-t border-stone-200 pt-6 font-sans text-caption leading-relaxed text-ink-muted">
             No gestionamos garantías, reparaciones, instalaciones ni pedidos.
             Para una incidencia con un modelo concreto, la vía más rápida es el
             servicio de atención al cliente del fabricante o el instalador que

@@ -138,16 +138,16 @@ export default function DisenoPage() {
 
         <div className="relative z-10 mx-auto max-w-3xl px-6 text-center">
           <div
-            className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mb-8 h-px w-12 bg-sage"
             aria-hidden="true"
           />
-          <p className="font-sans text-eyebrow uppercase tracking-wider text-stone-300">
+          <p className="font-sans text-eyebrow uppercase tracking-wider text-hero-ink">
             Diseño
           </p>
           <h1 className="mb-6 mt-4 text-balance font-serif text-h1 tracking-tight text-white">
             El baño como santuario
           </h1>
-          <p className="font-sans text-body-lg leading-relaxed text-stone-200">
+          <p className="font-sans text-body-lg leading-relaxed text-hero-ink">
             Donde la tecnología se integra sin ruido y los materiales nobles
             crean espacios de calma.
           </p>
@@ -159,7 +159,7 @@ export default function DisenoPage() {
       {/* 2. Introducción editorial: la estética del silencio como punto de partida. */}
       <section className="px-6 py-16 md:py-24">
         <div className="mx-auto max-w-3xl">
-          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-[#7A8B7C]">
+          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-sage">
             SUI Magazine — Diseño
           </p>
           <h2 className="font-serif text-2xl md:text-3xl tracking-tight text-stone-900 mb-6">
@@ -180,7 +180,7 @@ export default function DisenoPage() {
         className="scroll-mt-24 bg-stone-50 px-6 py-16 md:py-24"
       >
         <div className="mx-auto max-w-5xl">
-          <p className="mb-4 text-center text-xs font-medium uppercase tracking-widest text-[#7A8B7C]">
+          <p className="mb-4 text-center text-xs font-medium uppercase tracking-widest text-sage">
             Explora Diseño
           </p>
           <h2 className="mb-4 text-center font-serif text-2xl tracking-tight text-stone-900 md:text-3xl">
@@ -197,18 +197,18 @@ export default function DisenoPage() {
               <Link
                 key={area.number}
                 href={area.href}
-                className="group block rounded-sm border border-stone-200 bg-white p-8 transition-colors hover:border-[#7A8B7C] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
+                className="group block rounded-sm border border-stone-200 bg-white p-8 transition-colors hover:border-sage focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-stone-900"
               >
-                <p className="mb-2 text-xs font-medium uppercase tracking-widest text-[#7A8B7C]">
+                <p className="mb-2 text-xs font-medium uppercase tracking-widest text-sage">
                   {area.number} / {area.category}
                 </p>
-                <h3 className="mb-3 font-serif text-xl text-stone-900 transition-colors group-hover:text-[#7A8B7C]">
+                <h3 className="mb-3 font-serif text-xl text-stone-900 transition-colors group-hover:text-sage">
                   {area.title}
                 </h3>
                 <p className="mb-6 text-sm leading-relaxed text-stone-600">
                   {area.description}
                 </p>
-                <span className="inline-flex items-center text-sm font-medium uppercase text-[#7A8B7C] transition-colors group-hover:text-stone-900">
+                <span className="inline-flex items-center text-sm font-medium uppercase text-sage transition-colors group-hover:text-stone-900">
                   Explorar {area.category}{" "}
                   <span className="ml-1" aria-hidden="true">
                     {"\u2197\uFE0E"}
@@ -225,10 +225,10 @@ export default function DisenoPage() {
         <div className="mx-auto max-w-6xl">
           <div className="max-w-3xl">
             <div
-              className="mb-6 h-px w-12 bg-[#7A8B7C]"
+              className="mb-6 h-px w-12 bg-sage"
               aria-hidden="true"
             />
-            <p className="font-sans text-eyebrow uppercase text-stone-500">
+            <p className="font-sans text-eyebrow uppercase text-ink-muted">
               Criterios
             </p>
             <h2 className="mb-6 mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -245,10 +245,10 @@ export default function DisenoPage() {
             {designPrinciples.map((principle) => (
               <article
                 key={principle.number}
-                className="border-t border-stone-300 pt-6 transition-colors duration-300 hover:border-[#7A8B7C]"
+                className="border-t border-stone-300 pt-6 transition-colors duration-300 hover:border-sage"
               >
                 <span
-                  className="font-serif text-4xl text-stone-400"
+                  className="font-serif text-4xl text-ink-muted"
                   aria-hidden="true"
                 >
                   {principle.number}
@@ -269,14 +269,14 @@ export default function DisenoPage() {
       <section className="bg-white px-6 py-24">
         <div className="mx-auto max-w-3xl text-center">
           <div
-            className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mb-8 h-px w-12 bg-sage"
             aria-hidden="true"
           />
           <blockquote className="mb-8 text-balance font-serif text-3xl italic leading-tight text-stone-800 md:text-4xl">
             “El buen diseño no se impone. Se sugiere.”
           </blockquote>
           <div
-            className="mx-auto h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto h-px w-12 bg-sage"
             aria-hidden="true"
           />
         </div>
@@ -286,10 +286,10 @@ export default function DisenoPage() {
       <section className="bg-stone-50 px-6 py-24">
         <div className="mx-auto max-w-2xl text-center">
           <div
-            className="mx-auto mb-8 h-px w-12 bg-[#7A8B7C]"
+            className="mx-auto mb-8 h-px w-12 bg-sage"
             aria-hidden="true"
           />
-          <p className="font-sans text-eyebrow uppercase text-stone-500">
+          <p className="font-sans text-eyebrow uppercase text-ink-muted">
             Del deseo a la decisión
           </p>
           <h2 className="mb-6 mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">

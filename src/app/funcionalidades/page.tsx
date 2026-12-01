@@ -205,7 +205,7 @@ export default function FuncionalidadesPage() {
       {/* 1. Hero de sección. */}
       <section className="flex h-[50vh] min-h-[380px] items-center justify-center bg-stone-100 px-6">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="mb-4 font-sans text-eyebrow uppercase text-stone-500">
+          <p className="mb-4 font-sans text-eyebrow uppercase text-ink-muted">
             Guía técnica · Sui Magazine
           </p>
           <h1 className="mb-4 text-balance font-serif text-h1 tracking-tight text-stone-900">
@@ -238,7 +238,7 @@ export default function FuncionalidadesPage() {
             index > 0 ? " border-t border-stone-200 pt-16" : ""
           }`}
         >
-          <p className="mb-4 font-sans text-eyebrow uppercase text-stone-400">
+          <p className="mb-4 font-sans text-eyebrow uppercase text-ink-muted">
             {feature.label}
           </p>
           <h2 className="mb-6 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -251,7 +251,7 @@ export default function FuncionalidadesPage() {
             <strong className="font-semibold">Mejores modelos:</strong>{" "}
             {feature.models}
           </p>
-          <p className="font-sans text-caption italic text-stone-500">
+          <p className="font-sans text-caption italic text-ink-muted">
             Nivel de precio: {feature.price}
           </p>
         </section>
@@ -263,7 +263,12 @@ export default function FuncionalidadesPage() {
           Resumen rápido por funcionalidades
         </h2>
 
-        <div className="overflow-x-auto">
+        <div
+          className="overflow-x-auto focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-stone-900"
+          role="region"
+          aria-label="Resumen rápido por funcionalidades"
+          tabIndex={0}
+        >
           <table className="w-full min-w-[820px] border-collapse">
             <caption className="sr-only">
               Comparativa de funcionalidades, usuarios ideales, modelos

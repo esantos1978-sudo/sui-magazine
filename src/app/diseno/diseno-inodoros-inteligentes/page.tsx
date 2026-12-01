@@ -45,13 +45,13 @@ export default function DisenoProductoPage() {
         />
         <div className="absolute inset-0 bg-stone-950/60" aria-hidden="true" />
         <div className="relative mx-auto max-w-3xl text-center">
-          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-stone-300">
+          <p className="mb-4 text-xs font-medium uppercase tracking-widest text-hero-ink">
             Diseño / Producto
           </p>
           <h1 className="font-serif text-3xl md:text-5xl tracking-tight text-white text-balance mb-6">
             Diseño que se siente: la evolución del inodoro inteligente
           </h1>
-          <p className="text-lg md:text-xl text-stone-200 leading-relaxed italic text-balance">
+          <p className="text-lg md:text-xl text-hero-ink leading-relaxed italic text-balance">
             El diseño de un inodoro inteligente va mucho más allá de su
             apariencia. Detrás de sus líneas, proporciones y controles existe un
             trabajo de ingeniería que busca integrar tecnología, ergonomía y
@@ -306,7 +306,7 @@ export default function DisenoProductoPage() {
             </p>
           </section>
 
-          <section className="bg-stone-50 p-8 md:p-12 rounded-sm border-l-4 border-[#7A8B7C]">
+          <section className="bg-stone-50 p-8 md:p-12 rounded-sm border-l-4 border-sage">
             <h2 className="font-serif text-2xl md:text-3xl tracking-tight text-stone-900 mb-4">
               Hacia un diseño más humano
             </h2>
@@ -352,7 +352,7 @@ export default function DisenoProductoPage() {
             </Link>
             <Link
               href="/bienestar"
-              className="px-6 py-3 bg-[#7A8B7C] text-white hover:bg-[#6a7b6c] transition-colors rounded-sm text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              className="px-6 py-3 bg-sage text-white hover:bg-sage-deep transition-colors rounded-sm text-sm font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
             >
               Bienestar
             </Link>

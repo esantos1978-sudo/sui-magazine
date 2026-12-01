@@ -22,7 +22,7 @@ export default function Home() {
         />
 
         <div className="relative z-10 mx-auto max-w-3xl px-6 text-center text-white">
-          <p className="mb-6 text-eyebrow uppercase text-white/70">
+          <p className="mb-6 text-eyebrow uppercase text-hero-ink">
             El ritual del agua · Nº 01
           </p>
           <h1 className="font-serif text-h1 tracking-tight">
@@ -55,7 +55,7 @@ export default function Home() {
       {/* C. Los tres formatos: accesorio mecánico, tapa inteligente e inodoro completo. */}
       <section className="mx-auto max-w-5xl px-6 py-24">
         <div className="mb-16 text-center md:text-left">
-          <span className="text-eyebrow uppercase tracking-wider text-stone-500">
+          <span className="text-eyebrow uppercase tracking-wider text-ink-muted">
             DESCUBRE LOS FORMATOS
           </span>
           <h2 className="mt-4 mb-6 text-balance font-serif text-h2 tracking-tight text-stone-900">
@@ -187,7 +187,7 @@ export default function Home() {
       {/* F. Silos: mapa completo de la arquitectura editorial. */}
       <section className="mx-auto max-w-6xl px-6 py-24">
         <div className="mb-16 max-w-2xl">
-          <span className="text-eyebrow uppercase tracking-wider text-stone-500">
+          <span className="text-eyebrow uppercase tracking-wider text-ink-muted">
             Explora el magazine
           </span>
           <h2 className="mt-4 text-h3 tracking-tight">Seis silos, un mismo ritual</h2>
@@ -229,10 +229,10 @@ export default function Home() {
               <div className="w-full min-w-0 flex-1 pt-2">
                 {/* Categoría arriba */}
                 <div className="mb-6 flex items-center justify-between">
-                  <span className="text-eyebrow uppercase text-stone-500">
+                  <span className="text-eyebrow uppercase text-ink-muted">
                     Sostenibilidad
                   </span>
-                  <span className="font-sans text-xs tracking-wide text-stone-400">
+                  <span className="font-sans text-xs tracking-wide text-ink-muted">
                     Octubre 2026
                   </span>
                 </div>
@@ -277,10 +277,10 @@ export default function Home() {
               <div className="w-full min-w-0 flex-1 pt-2">
                 {/* Categoría arriba */}
                 <div className="mb-6 flex items-center justify-between">
-                  <span className="text-eyebrow uppercase text-stone-500">
+                  <span className="text-eyebrow uppercase text-ink-muted">
                     Análisis técnico
                   </span>
-                  <span className="font-sans text-xs tracking-wide text-stone-400">
+                  <span className="font-sans text-xs tracking-wide text-ink-muted">
                     Octubre 2026
                   </span>
                 </div>
@@ -325,10 +325,10 @@ export default function Home() {
               <div className="w-full min-w-0 flex-1 pt-2">
                 {/* Categoría arriba */}
                 <div className="mb-6 flex items-center justify-between">
-                  <span className="text-eyebrow uppercase text-stone-500">
+                  <span className="text-eyebrow uppercase text-ink-muted">
                     Guía práctica
                   </span>
-                  <span className="font-sans text-xs tracking-wide text-stone-400">
+                  <span className="font-sans text-xs tracking-wide text-ink-muted">
                     Octubre 2026
                   </span>
                 </div>
