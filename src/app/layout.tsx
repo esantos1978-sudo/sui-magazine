@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 
+import CookieConsent, { CookieConsentProvider } from "@/components/CookieConsent";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import Layout from "@/components/Layout";
 
 import "./globals.css";
@@ -107,6 +109,18 @@ export const viewport: Viewport = {
   colorScheme: "light",
 };
 
+/**
+ * Analítica y consentimiento (RGPD).
+ *
+ * `CookieConsentProvider` es el único origen de verdad del consentimiento y
+ * envuelve a la revista completa, al banner y a GA4: así la señal viaja por
+ * contexto y no por eventos de `window` (un evento puede dispararse antes de
+ * que el consumidor esté montado).
+ *
+ * El orden importa poco —el banner y la analítica se condicionan al mismo
+ * estado—, pero ambos quedan al final del `<body>` para no intercalar script
+ * ni capas fijas entre la interfaz y el contenido.
+ */
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -121,7 +135,11 @@ export default function RootLayout({
         />
       </head>
       <body className="font-sans antialiased">
-        <Layout>{children}</Layout>
+        <CookieConsentProvider>
+          <Layout>{children}</Layout>
+          <CookieConsent />
+          <GoogleAnalytics />
+        </CookieConsentProvider>
       </body>
     </html>
   );

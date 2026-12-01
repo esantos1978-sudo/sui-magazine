@@ -25,6 +25,7 @@ Sui Magazine es un magazine editorial digital minimalista, inspirado en el estil
 - **Página B2B con ROI:** `/profesionales` incluye costes ocultos del aseo tradicional, beneficios operativos, tabla de retorno de la inversión orientativa, FAQ y CTA de contacto.
 - **Agente de scraping integrado:** script de Node.js + Playwright que descarga imágenes de producto, las valida y las convierte a JPEG real.
 - **Accesibilidad base:** landmarks semánticos, etiquetas `aria`, elementos decorativos ocultos y estados de foco visibles.
+- **Privacidad y analítica:** aviso de cookies propio (sin librerías externas), consentimiento persistido en `localStorage` y Google Analytics 4 que solo se carga **después** de aceptar, con `page_view` manual en cada cambio de ruta del App Router.
 - **Calidad de código:** ESLint con `next/core-web-vitals` y `next/typescript`, más comprobación de tipos en el build.
 
 > **Alcance actual del SEO:** existe SEO técnico base con `metadataBase`, URLs canónicas por ruta, Open Graph (la imagen social global es la foto del hero, `/images/hero-lujo-negro.jpg`), Twitter Cards, JSON-LD global `WebSite`/`Organization`, JSON-LD `Article` en los cinco artículos, `robots.txt` y `sitemap.xml` generados con la Metadata API de Next.js. Todavía no hay una imagen Open Graph dedicada por artículo ni datos estructurados `Product`/`FAQPage`; las fechas del JSON-LD `Article` son provisionales. Son mejoras previstas para una fase posterior.
@@ -73,6 +74,8 @@ sui-magazine/
 │   │       ├── tapa-inteligente/page.tsx
 │   │       └── bide-japones-sostenibilidad/page.tsx
 │   ├── components/
+│   │   ├── CookieConsent.tsx             # Contexto de consentimiento y barra RGPD
+│   │   ├── GoogleAnalytics.tsx           # GA4 tras consentimiento y page_view por ruta
 │   │   └── Layout.tsx                    # Header, main y footer compartidos
 │   ├── content/
 │   │   └── formats.ts                    # Datos de los tres formatos de washlet
@@ -86,6 +89,7 @@ sui-magazine/
 │           └── *.jpg
 ├── scripts/
 │   └── scraper.mjs                       # Agente extractor con Playwright
+├── .env.example
 ├── .eslintrc.json
 ├── next.config.mjs
 ├── package.json
@@ -128,7 +132,7 @@ El contenido editorial vive directamente en los archivos TSX y en `src/content/f
 - **Git** para clonar el repositorio.
 - Conexión a internet para descargar las Google Fonts en el primer build y para ejecutar el scraper.
 
-No se necesitan variables de entorno para arrancar el proyecto.
+El proyecto arranca sin variables de entorno. La analítica es opcional: copia `.env.example` a `.env.local` y define `NEXT_PUBLIC_GA_ID` con el ID de medición de GA4 (ver [Cookies y analítica](#-cookies-y-analítica-rgpd)). Sin esa variable el sitio funciona igual y no carga ningún script de terceros.
 
 ### Instalación local
 
@@ -185,6 +189,35 @@ npm run start
 > El resto de la suite de accesibilidad (`npm run a11y`, `a11y:compare`, `a11y:photo`, `a11y:contrast`…) se documenta en [`scripts/a11y-README.md`](scripts/a11y-README.md).
 
 > Actualmente no hay script de tests automatizados.
+
+---
+
+## 🍪 Cookies y analítica (RGPD)
+
+No hay librerías de cookies: el consentimiento se resuelve con dos componentes propios.
+
+| Pieza | Archivo | Responsabilidad |
+|---|---|---|
+| Contexto + barra | `src/components/CookieConsent.tsx` | Lee `localStorage`, pinta la barra inferior y expone `accept` / `reject` por contexto |
+| GA4 | `src/components/GoogleAnalytics.tsx` | Inyecta `gtag.js` solo con consentimiento y envía `page_view` en cada ruta |
+
+Reglas de funcionamiento:
+
+- **Clave:** `sui_cookie_consent` en `localStorage`, con los valores `accepted` o `rejected`. Cualquier otro valor —o un almacenamiento bloqueado, como en navegación privada— cuenta como «sin decidir» y la barra vuelve a aparecer.
+- **Nada antes de aceptar:** sin consentimiento `GoogleAnalytics` devuelve `null`, así que el HTML servido no contiene ninguna etiqueta `<script>` de `googletagmanager.com`. No se descarga ni un byte de Google.
+- **`page_view` en SPA:** `gtag('config', …)` se lanza con `send_page_view: false` y el evento se envía a mano desde un `useEffect` que observa `usePathname`. Un `page_view` por ruta, incluida la primera, sin duplicados.
+- **Rechazar es tan fácil como aceptar:** la barra muestra «Rechazar» junto a «Aceptar», con la misma visibilidad (criterio AEPD). Rechazar guarda la decisión y no carga nada.
+- **Retirar el consentimiento:** al borrar las cookies y el almacenamiento local del sitio, el aviso reaparece. La política de privacidad de `/legal` detalla qué se mide y cómo revocarlo.
+- **`strategy="afterInteractive"`:** el script de terceros no compite con el LCP; la página se pinta e hidrata antes de ir a buscarlo.
+
+### Comprobar el comportamiento en local
+
+1. `npm run build` y `npm run start`.
+2. Abre una ventana de incógnito: la barra aparece al pie y en el HTML de la página no hay ninguna etiqueta de `googletagmanager.com`.
+3. Pulsa **Aceptar**: se carga `https://www.googletagmanager.com/gtag/js?id=…` y `localStorage` guarda `sui_cookie_consent=accepted`.
+4. Recarga: la barra no vuelve a salir. Navega entre secciones y comprueba en *Network* que cada cambio de ruta envía un `page_view`.
+
+> Con el ID de ejemplo `G-XXXXXXXXXX` la etiqueta de Google se carga, pero GA4 no registra visitas: sustituye el valor por el ID real del flujo de datos antes de publicar.
 
 ---
 

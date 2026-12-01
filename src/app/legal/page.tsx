@@ -43,11 +43,19 @@ const legalDetails: LegalDetail[] = [
   },
 ];
 
-/** Compromisos concretos de privacidad y cookies. */
+/**
+ * Compromisos concretos de privacidad y cookies.
+ *
+ * El tercer y cuarto punto describen la analítica real del sitio: Google
+ * Analytics 4 con consentimiento previo. Si algún día se añade otra herramienta
+ * de medición, esta lista debe actualizarse en el mismo commit que el código.
+ */
 const privacyPoints = [
   "No cedemos tus datos personales a terceros ni los utilizamos para elaborar perfiles comerciales.",
   "Si te suscribes al boletín, puedes darte de baja con un solo clic desde cualquier envío.",
-  "Solo utilizamos cookies técnicas esenciales para el funcionamiento del sitio. No hay cookies publicitarias ni herramientas de seguimiento.",
+  "Usamos cookies técnicas propias, imprescindibles para que el sitio funcione, y no hay cookies publicitarias ni publicidad comportamental.",
+  "La analítica de tráfico (Google Analytics 4) solo se activa si aceptas el aviso de cookies. Si lo rechazas, el sitio no carga ningún script de medición y no se envía dato alguno a Google.",
+  "Puedes retirar el consentimiento en cualquier momento: borra las cookies de este sitio en tu navegador y el aviso volverá a aparecer en la siguiente visita.",
   "Los correos que nos envías se conservan únicamente durante el tiempo necesario para atender tu consulta o cumplir una obligación legal.",
 ];
 
@@ -171,7 +179,7 @@ export default function LegalPage() {
             ))}
           </div>
           <p className="mt-10 border-t border-stone-200 pt-6 font-sans text-caption leading-relaxed text-ink-muted">
-            Última revisión: octubre de 2026.
+            Última revisión: diciembre de 2026.
           </p>
         </div>
       </section>
