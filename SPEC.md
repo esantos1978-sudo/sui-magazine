@@ -936,7 +936,7 @@ Cada `page.tsx` sigue este orden:
 - El HTML declara `lang="es"`.
 - Los títulos de página no incluyen la firma: el template raíz añade `| SUI Magazine` una sola vez.
 - Los artículos y páginas editoriales usan `type: "article"`; la home usa `website`.
-- `src/app/robots.ts` genera `/robots.txt` con la Metadata API de Next.js: permite todo el sitio, bloquea `/api/` y `/_next/`, y declara el sitemap de producción.
+- `src/app/robots.ts` genera `/robots.txt` con la Metadata API de Next.js: permite todo el sitio, permite explícitamente `/_next/static/` y `/_next/image` (necesarios para el renderizado de Googlebot), bloquea solo `/api/` y declara el sitemap de producción.
 - `src/app/sitemap.ts` genera `/sitemap.xml` con la home, los seis silos, los índices editoriales, las páginas institucionales y los cinco artículos.
 - `src/app/layout.tsx` incluye un bloque JSON-LD global de tipo `WebSite` con `publisher` de tipo `Organization`; el logo oficial es `/logo.png` (el wordmark «Sui», 1774 × 887, PNG sobre fondo crema). El mismo logo lo declara `getArticleJsonLd()` en `src/content/articles.ts`.
 - Las cinco páginas de artículo inyectan un bloque JSON-LD `Article` generado por `getArticleJsonLd()` en `src/content/articles.ts`. Incluye titular, extracto, imagen absoluta, autor, publisher y fechas. Las fechas siguen siendo provisionales (`2024-01-01`) hasta añadir fechas ISO por artículo.
