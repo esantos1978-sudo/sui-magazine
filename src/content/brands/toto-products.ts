@@ -9,9 +9,8 @@
  * sin llamadas comerciales. Los datos técnicos proceden de la información
  * pública del fabricante (TOTO USA y TOTO Europe).
  *
- * Este archivo vive en `src/content` (texto) y no en `src/data/brands`, donde
- * está la selección mínima que consume la ficha de marca: aquí el producto se
- * describe con más detalle y se le asocia una imagen local.
+ * Este archivo vive en `src/content` (texto) y es el que consume la ficha de
+ * marca: describe cada pieza con detalle y le asocia una imagen local.
  *
  * NOTA SOBRE LOS MODELOS. El catálogo cambia de un mercado a otro y por
  * temporadas, así que la lista sigue lo que hoy se puede ver en las webs

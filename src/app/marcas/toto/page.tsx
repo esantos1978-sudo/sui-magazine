@@ -3,14 +3,15 @@ import Image from "next/image";
 import Link from "next/link";
 
 import SiloSubnav from "@/components/SiloSubnav";
-import { totoProducts } from "@/data/brands/toto";
+import { totoProducts, type TotoRange } from "@/content/brands/toto-products";
 
 /**
  * Ficha de marca de TOTO dentro del silo Marcas.
  *
  * Es la plantilla editorial que se reutilizará para el resto de fabricantes:
- * hero de sección, retrato de marca, pilares tecnológicos y selección de
- * producto. La ficha es contenido editorial: no incluye llamadas comerciales.
+ * hero de sección, retrato de marca, pilares tecnológicos y catálogo de
+ * producto agrupado por gamas. La ficha es contenido editorial: no incluye
+ * llamadas comerciales.
  *
  * Se renderiza dentro del Layout global de `src/app/layout.tsx`, que ya
  * incluye el header, el `<main>` y el footer; por eso aquí no se vuelve a
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
   },
   title: "TOTO: el estándar silencioso de la higiene",
   description:
-    "Ficha editorial de TOTO: historia, filosofía de diseño y tres piezas clave —NEOREST NX2, Washlet G4 y la colección Gallery— dentro del directorio de marcas de Sui Magazine.",
+    "Ficha editorial de TOTO: historia, filosofía de diseño y catálogo comentado de diez piezas, de la gama NEOREST a la entrada, dentro del directorio de marcas de Sui Magazine.",
   openGraph: {
     title: "TOTO: el estándar silencioso de la higiene",
     description:
@@ -56,6 +57,43 @@ const technologies = [
     name: "PREMIST",
     description:
       "Una nebulización previa al uso que humedece la superficie y facilita que todo se arrastre con una descarga más ligera.",
+  },
+];
+
+/**
+ * Bloques de gama del catálogo de producto.
+ *
+ * `columns` reparte las tarjetas en escritorio: NEOREST respira en dos
+ * columnas y las gamas de tres piezas forman una sola fila. En tablet siempre
+ * dos columnas y en móvil una.
+ */
+const productRanges: {
+  range: TotoRange;
+  index: string;
+  title: string;
+  lead: string;
+  columns: 2 | 3;
+}[] = [
+  {
+    range: "NEOREST",
+    index: "01",
+    title: "Gama NEOREST",
+    lead: "La cumbre del catálogo: cerámica y electrónica fundidas en una sola forma.",
+    columns: 2,
+  },
+  {
+    range: "WASHLET",
+    index: "02",
+    title: "Gama WASHLET",
+    lead: "El estándar que llevó el agua templada al cuarto de baño doméstico.",
+    columns: 3,
+  },
+  {
+    range: "ENTRADA",
+    index: "03",
+    title: "Gama de entrada",
+    lead: "La puerta de acceso a la higiene con agua, con la misma cerámica de la casa.",
+    columns: 3,
   },
 ];
 
@@ -201,54 +239,99 @@ export default function TotoBrandPage() {
           </figure>
         </div>
       </section>
-      {/* 4. Selección de producto, en el lenguaje de las fichas de marca. */}
-      <section className="mx-auto max-w-5xl px-6 py-24">
-        <div className="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between md:gap-12">
-          <div>
+      {/* 4. Selección de modelos: el catálogo completo, agrupado por gamas. */}
+      <section className="bg-white px-6 py-24">
+        <div className="mx-auto max-w-5xl">
+          <div className="max-w-2xl">
             <p className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
-              Selección editorial
+              Catálogo
             </p>
             <h2 className="mt-4 text-balance font-serif text-h2 tracking-tight text-stone-900">
-              Tres piezas clave
+              Selección de modelos
             </h2>
+            <p className="mt-6 font-sans text-body-lg leading-relaxed text-stone-600">
+              Un recorrido por la ingeniería de TOTO, desde la cumbre de la
+              automatización hasta la democratización del confort.
+            </p>
           </div>
-          <p className="max-w-sm font-sans text-caption leading-relaxed text-ink-muted">
-            Una lectura breve del catálogo. No es una comparativa: es la puerta
-            de entrada a la marca.
-          </p>
-        </div>
 
-        <ol className="space-y-10">
-          {totoProducts.map((product, index) => (
-            <li
-              key={product.id}
-              id={product.id}
-              className="scroll-mt-24 border-t border-stone-300 pt-8 transition-colors hover:border-sage"
-            >
-              <div className="grid grid-cols-1 gap-4 md:grid-cols-12 md:gap-8">
-                {/* Numeral ornamental: el orden ya lo aporta la lista (`<ol>`). */}
-                <p
-                  className="font-serif text-lg text-ink-muted md:col-span-1"
-                  aria-hidden="true"
+          <div className="mt-20 space-y-20">
+            {productRanges.map((group) => {
+              const products = totoProducts.filter(
+                (product) => product.range === group.range,
+              );
+
+              return (
+                <div
+                  key={group.range}
+                  id={`gama-${group.range.toLowerCase()}`}
+                  className="scroll-mt-24"
                 >
-                  {String(index + 1).padStart(2, "0")}
-                </p>
-                <h3 className="text-balance font-serif text-h3 tracking-tight text-stone-900 md:col-span-4">
-                  {product.name}
-                </h3>
-                <div className="md:col-span-7">
-                  <p className="font-sans text-body-base leading-relaxed text-stone-700">
-                    {product.description}
-                  </p>
-                  <p className="mt-4 flex items-start gap-3 font-sans text-sm text-sage">
-                    <span aria-hidden="true">→</span>
-                    <span>{product.highlight}</span>
-                  </p>
+                  <div className="border-t border-stone-300 pt-8">
+                    <div className="flex flex-col gap-y-2 md:flex-row md:flex-wrap md:items-baseline md:justify-between md:gap-x-6">
+                      <div className="flex items-baseline gap-4">
+                        {/* Numeral ornamental: el orden lo aporta el propio bloque. */}
+                        <span
+                          className="font-serif text-lg text-ink-muted"
+                          aria-hidden="true"
+                        >
+                          {group.index}
+                        </span>
+                        <h3 className="text-balance font-serif text-h3 tracking-tight text-stone-900">
+                          {group.title}
+                        </h3>
+                      </div>
+                      <span className="font-sans text-eyebrow uppercase tracking-wider text-ink-muted">
+                        {products.length} piezas
+                      </span>
+                    </div>
+                    <p className="mt-3 max-w-xl font-sans text-caption leading-relaxed text-ink-muted">
+                      {group.lead}
+                    </p>
+                  </div>
+
+                  <ul
+                    className={`mt-10 grid grid-cols-1 gap-8 md:grid-cols-2 ${
+                      group.columns === 2 ? "lg:grid-cols-2" : "lg:grid-cols-3"
+                    }`}
+                  >
+                    {products.map((product) => (
+                      <li
+                        key={product.id}
+                        id={product.id}
+                        className="scroll-mt-24"
+                      >
+                        <article>
+                          <div className="relative aspect-[4/3] overflow-hidden rounded-sm bg-stone-100">
+                            <Image
+                              src={product.image}
+                              alt={product.imageAlt}
+                              fill
+                              sizes="(min-width: 1024px) 33vw, (min-width: 768px) 45vw, 90vw"
+                              className="object-contain"
+                            />
+                          </div>
+                          <h4 className="mt-6 text-balance font-serif text-xl tracking-tight text-stone-900">
+                            {product.name}
+                          </h4>
+                          <p className="mt-3 font-sans text-xs uppercase tracking-wider text-stone-500">
+                            {product.priceRange}
+                          </p>
+                          <p className="mt-3 line-clamp-3 font-sans text-sm leading-relaxed text-stone-600">
+                            {product.summary}
+                          </p>
+                          <p className="mt-2 font-sans text-xs italic text-stone-500">
+                            {product.audience}
+                          </p>
+                        </article>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-              </div>
-            </li>
-          ))}
-        </ol>
+              );
+            })}
+          </div>
+        </div>
       </section>
     </div>
   );
