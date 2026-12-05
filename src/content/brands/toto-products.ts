@@ -12,6 +12,24 @@
  * Este archivo vive en `src/content` (texto) y no en `src/data/brands`, donde
  * está la selección mínima que consume la ficha de marca: aquí el producto se
  * describe con más detalle y se le asocia una imagen local.
+ *
+ * NOTA SOBRE LOS MODELOS. El catálogo cambia de un mercado a otro y por
+ * temporadas, así que la lista sigue lo que hoy se puede ver en las webs
+ * oficiales (TOTO Europe y TOTO USA) en lugar de un nombre fijo:
+ *
+ * - Los NEOREST AH y RH, todavía citados en notas de prensa, ya no figuran en
+ *   el catálogo europeo: la gama NEOREST se reduce hoy a WX1 y WX2 (más las
+ *   variantes en negro y blanco mate). Se han incluido esos dos modelos, que
+ *   son además los que se venden en España.
+ * - El histórico G4 se ha sustituido por el RG, el asiento de referencia de la
+ *   marca en Europa, y por el G5A, el inodoro inteligente integrado de la
+ *   gama WASHLET+.
+ * - El C5 y el B200 aparecen como descatalogados en el mercado estadounidense
+ *   y no existen en el europeo: su papel lo cubren el S2, el RG Lite y la
+ *   cerámica CF.
+ *
+ * Las franjas de precio son orientativas (mercado español, IVA incluido) y
+ * sirven para situar la pieza dentro del catálogo, no como tarifa.
  */
 
 /** Gama del catálogo a la que pertenece la pieza. */
@@ -27,7 +45,7 @@ export interface TotoProduct {
   name: string;
   /** Gama del catálogo a la que pertenece. */
   range: TotoRange;
-  /** Posición orientativa en el catálogo, en lenguaje editorial. */
+  /** Franja de precio orientativa: gama y horquilla aproximada. */
   priceRange: string;
   /** Para quién tiene sentido esta pieza. */
   audience: string;
@@ -51,7 +69,7 @@ export const totoProducts: TotoProduct[] = [
     slug: "neorest-nx2",
     name: "NEOREST® NX2",
     range: "NEOREST",
-    priceRange: "Gama alta",
+    priceRange: "Gama alta · Desde 4.500€",
     audience:
       "Quien busca la pieza insignia de la casa y dispone de un baño amplio para un inodoro de suelo.",
     summary:
@@ -65,7 +83,7 @@ export const totoProducts: TotoProduct[] = [
     slug: "neorest-nx1",
     name: "NEOREST® NX1",
     range: "NEOREST",
-    priceRange: "Gama alta",
+    priceRange: "Gama alta · Desde 4.500€",
     audience:
       "Baños con espacio: la pieza pide algo más de fondo que su hermana pequeña.",
     summary:
@@ -79,7 +97,7 @@ export const totoProducts: TotoProduct[] = [
     slug: "neorest-wx2",
     name: "NEOREST® WX2",
     range: "NEOREST",
-    priceRange: "Gama alta",
+    priceRange: "Gama alta · Desde 4.500€",
     audience:
       "Reformas con cisterna empotrada y suelo continuo, donde el inodoro debe flotar.",
     summary:
@@ -93,7 +111,7 @@ export const totoProducts: TotoProduct[] = [
     slug: "neorest-wx1",
     name: "NEOREST® WX1",
     range: "NEOREST",
-    priceRange: "Gama alta",
+    priceRange: "Gama alta · Desde 4.500€",
     audience:
       "Quien quiere el formato suspendido con la electrónica de la casa, sin añadidos.",
     summary:
@@ -107,7 +125,7 @@ export const totoProducts: TotoProduct[] = [
     slug: "washlet-g5a",
     name: "WASHLET® G5A",
     range: "WASHLET",
-    priceRange: "Gama media-alta",
+    priceRange: "Gama media-alta · 2.000€ - 3.500€",
     audience:
       "Quien quiere un inodoro inteligente compacto, de una sola pieza y sin obra.",
     summary:
@@ -121,7 +139,7 @@ export const totoProducts: TotoProduct[] = [
     slug: "washlet-rg",
     name: "WASHLET® RG",
     range: "WASHLET",
-    priceRange: "Gama media",
+    priceRange: "Gama media · 800€ - 1.500€",
     audience:
       "El estándar doméstico en España: se monta sobre cerámica TOTO o sobre un inodoro compatible.",
     summary:
@@ -135,7 +153,7 @@ export const totoProducts: TotoProduct[] = [
     slug: "washlet-s7a",
     name: "WASHLET® S7A",
     range: "WASHLET",
-    priceRange: "Gama media",
+    priceRange: "Gama media · 800€ - 1.500€",
     audience:
       "Renovar el baño sin cambiar el inodoro: se instala como un asiento.",
     summary:
@@ -149,7 +167,7 @@ export const totoProducts: TotoProduct[] = [
     slug: "washlet-rg-lite",
     name: "WASHLET® RG Lite",
     range: "ENTRADA",
-    priceRange: "Gama media-baja",
+    priceRange: "Gama de entrada · 700€ - 900€",
     audience:
       "Primer Washlet, segunda residencia o reforma con presupuesto contenido.",
     summary:
@@ -163,7 +181,7 @@ export const totoProducts: TotoProduct[] = [
     slug: "washlet-s2",
     name: "WASHLET® S2",
     range: "ENTRADA",
-    priceRange: "Gama de entrada",
+    priceRange: "Gama de entrada · Menos de 600€",
     audience:
       "Inodoros estándar y presupuestos ajustados, sin renunciar a la electrónica.",
     summary:
@@ -177,7 +195,7 @@ export const totoProducts: TotoProduct[] = [
     slug: "ceramica-cf",
     name: "WC CF (CW142Y)",
     range: "ENTRADA",
-    priceRange: "Gama de entrada",
+    priceRange: "Gama de entrada · Menos de 500€",
     audience:
       "Proyectos con cisterna empotrada que resuelven el inodoro con cerámica y eligen el asiento aparte.",
     summary:
