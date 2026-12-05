@@ -183,7 +183,7 @@ Se cargan con `next/font/google`, `display: "swap"` y subconjunto `latin`. El `<
 **Reglas tipográficas:**
 
 1. **Titulares siempre en serif.** Un `h1`, `h2`, `h3` o `blockquote` editorial lleva `font-serif`; el cuerpo y la interfaz van en sans.
-2. Los tamaños se eligen de la escala. No se crean tamaños arbitrarios salvo las excepciones editoriales documentadas: numerales `text-4xl`, citas `text-3xl`/`text-4xl`, nombres de marca `text-4xl`/`text-5xl`, manifiesto `text-[100px]` en desktop y el H1 del hero editorial con imagen (`text-3xl md:text-5xl`, §3.9).
+2. Los tamaños se eligen de la escala. No se crean tamaños arbitrarios salvo las excepciones editoriales documentadas: numerales `text-4xl`, citas `text-3xl`/`text-4xl`, nombres de marca `text-4xl`/`text-5xl`, manifiesto `text-[100px]` en desktop, el H1 del hero editorial con imagen (`text-3xl md:text-5xl`, §3.9) y las reducciones de móvil de la home (`max-[374px]:text-[2rem]` en los H3 de destacados y `max-[374px]:text-[2.5rem]` en el H1 del hero).
 3. Los titulares que ocupan más de una línea usan `text-balance` y `tracking-tight`.
 4. Los **eyebrows** van en mayúsculas, con `text-eyebrow` y color `stone-500` o `stone-400`; sobre imagen, `stone-300` (§3.9). No se usan para párrafos.
 5. El cuerpo largo no supera los **65–75 caracteres por línea**: se consigue con `max-w-3xl` y variantes menores.
@@ -283,7 +283,7 @@ Toda página se renderiza dentro de `src/components/Layout.tsx`, que aporta el h
 
 | Tipo | Altura | Fondo | Contenido |
 |---|---|---|---|
-| Home | `h-[80vh] min-h-[520px]` | Imagen a sangre + overlay | Eyebrow, H1, entradilla blancos |
+| Home | `min-h-[max(520px,80vh)]` (crece con el texto) | Imagen a sangre + overlay | Eyebrow, H1, entradilla blancos |
 | Hub de categoría | `h-[50vh] min-h-[350px]` | Imagen a sangre (`next/image` con `fill`) + overlay `bg-stone-950/60` | Implementado por `CategoryHero`; usado en `/actualidad` y en las páginas institucionales (`/sobre-el-magazine`, `/soluciones`, `/metodologia`, `/contacto`, `/legal`). |
 | Pilar de sección y artículo editorial | `min-h-[50vh]` (crece con el contenido) | Imagen a sangre (`next/image` con `fill`) + overlay `bg-stone-950/60` | Patrón canónico: estructura, tipografía y reglas en §3.9. |
 | Cinematográfico | `h-[60vh] min-h-[400px]` | Imagen a sangre (`next/image` con `fill`) + overlay `bg-stone-950/60` | Texto en blanco (`text-white` / `text-stone-200`). Eyebrow en `text-stone-300`. Usado en `/diseno`. |
@@ -292,7 +292,9 @@ Toda página se renderiza dentro de `src/components/Layout.tsx`, que aporta el h
 
 El hero de sección puede incluir una línea salvia de `h-px w-12` antes del eyebrow. El H1 de los heroes claros es `font-serif text-h1 tracking-tight` con `text-balance` y `text-stone-900`; el del hero editorial con imagen usa la escala `text-3xl md:text-5xl` y `text-white`, según §3.9.
 
-**Regla de precedencia:** todo hero con imagen de fondo se implementa con el patrón de §3.9. Las alturas fijas de esta tabla (`h-[80vh]` de la home, `h-[60vh]` de `/diseno`, `h-[50vh] min-h-[350px]` de `CategoryHero`) describen las implementaciones ya existentes; en páginas nuevas se usa `min-h-[50vh]` para que el hero crezca con el texto.
+En la home el bloque de texto va centrado en `max-w-3xl` (768 px) y la entradilla se limita a `max-w-2xl` (672 px), dentro de los 65–75 caracteres por línea de §2.2. Los huecos entre eyebrow, H1 y entradilla crecen con el ancho: **24 px / 28 px** en móvil, **40 px / 40 px** desde `md`. En pantallas de 374 px o menos el H1 baja a `max-[374px]:text-[2.5rem]`: a 50 px «El nuevo ritual» entraba con 3 px de holgura a 360 px y partía en dos líneas descompensadas a 320 px.
+
+**Regla de precedencia:** todo hero con imagen de fondo se implementa con el patrón de §3.9. Las alturas fijas de esta tabla (`h-[60vh]` de `/diseno`, `h-[50vh] min-h-[350px]` de `CategoryHero`) describen las implementaciones ya existentes; en páginas nuevas se usa `min-h-[50vh]` para que el hero crezca con el texto. La home tampoco fija altura: usa `min-h-[max(520px,80vh)]`, que conserva los 80vh de referencia y deja crecer el bloque cuando el copy no cabe (por debajo de 375 px la entradilla medía 587 px dentro de un hero de 520 px y se recortaba).
 
 ### 3.2 Botones y enlaces
 
@@ -395,7 +397,7 @@ Motivos: optimización automática, tamaños responsivos, lazy loading, prevenci
 **Patrón A. Imagen a sangre con `fill`** (hero de home)
 
 ```tsx
-<div className="relative flex h-[80vh] min-h-[520px] items-center justify-center overflow-hidden">
+<div className="relative flex min-h-[max(520px,80vh)] items-center justify-center overflow-hidden">
   <Image
     src="/images/hero-lujo-negro.jpg"
     alt="Baño de lujo contemporáneo con inodoro inteligente japonés, mármol negro y luz cálida indirecta"
@@ -753,7 +755,7 @@ Utilizado en pilares de sección y artículos editoriales para dar impacto visua
 - **Misma estructura y tipografía, pendientes de añadir `quality={80}` al tocarlas:** `/tecnologia/innovacion`, `/tecnologia/sistemas-inteligentes` y `/tecnologia/sostenibilidad`.
 - **Variante de hub** (`CategoryHero`, H1 con token `text-h1` y `min-h-[350px]`): `/actualidad` a través de `SiloHub`, y las páginas institucionales `/sobre-el-magazine`, `/soluciones`, `/metodologia`, `/contacto` y `/legal`.
 - **Hero propio de hub** con la misma base visual, H1 `text-h1` y `min-h-[50vh] py-20`: `/tecnologia`.
-- **Variantes heredadas de altura fija y texto claro** que no se replican: home (`h-[80vh] min-h-[520px]`) y `/diseno` (`h-[60vh] min-h-[400px]`).
+- **Variante heredada de altura fija y texto claro** que no se replica: `/diseno` (`h-[60vh] min-h-[400px]`). La home conserva la fotografía oscura y los 80vh de referencia, pero con `min-h-[max(520px,80vh)]` para que el copy nunca se recorte.
 
 
 ---

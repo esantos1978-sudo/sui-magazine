@@ -6,8 +6,20 @@ import SiloGrid from "@/components/SiloGrid";
 export default function Home() {
   return (
     <>
-      {/* A. Hero: imagen a sangre con overlay para garantizar legibilidad. */}
-      <section className="relative flex h-[80vh] min-h-[520px] items-center justify-center overflow-hidden">
+      {/*
+        A. Hero: imagen a sangre con overlay para garantizar legibilidad.
+
+        LCP: `<Image priority>` en modo `fill` emite el `<link rel="preload"
+        as="image">` con `fetchpriority="high"` y el mismo srcset que la imagen,
+        de modo que se descarga una sola vez (≈86 KB en WebP para 1600 px; el
+        optimizador topa en el tamaño del original y nunca reescala). La altura
+        vive en CSS desde el primer render, así que la foto no provoca CLS.
+
+        Ritmo vertical: el alto es `max(520px, 80vh)` en lugar de un valor fijo,
+        para que en pantallas muy estrechas el bloque crezca con el texto en vez
+        de recortarse (el `overflow-hidden` está para la imagen, no para el copy).
+      */}
+      <section className="relative flex min-h-[max(520px,80vh)] items-center justify-center overflow-hidden">
         <Image
           src="/images/hero-lujo-negro.jpg"
           alt="Baño de lujo contemporáneo con inodoro inteligente japonés, mármol negro y luz cálida indirecta"
@@ -21,14 +33,21 @@ export default function Home() {
           aria-hidden="true"
         />
 
-        <div className="relative z-10 mx-auto max-w-3xl px-6 text-center text-white">
-          <p className="mb-6 text-eyebrow uppercase text-hero-ink">
+        {/*
+          El aire entre eyebrow, titular y entradilla crece con el ancho: en
+          móvil se mantiene el ritmo compacto (24/28 px) para no desbordar el
+          alto del hero, y a partir de `md` los huecos pasan a 40 px, que es la
+          proporción de revista. `max-w-3xl` (768 px) queda dentro del rango
+          cómodo de lectura para el H1 y `max-w-2xl` (672 px) para el lead.
+        */}
+        <div className="relative z-10 mx-auto max-w-3xl px-6 py-6 text-center text-white">
+          <p className="mb-6 text-eyebrow uppercase text-hero-ink md:mb-10">
             El ritual del agua · Nº 01
           </p>
-          <h1 className="font-serif text-h1 tracking-tight">
+          <h1 className="text-balance font-serif text-h1 tracking-tight max-[374px]:text-[2.5rem]">
             El nuevo ritual
           </h1>
-          <p className="mx-auto mt-7 max-w-2xl text-body-lg text-white/85">
+          <p className="mx-auto mt-7 max-w-2xl text-body-lg text-white/85 md:mt-10">
             Más allá del inodoro convencional. Los inodoros inteligentes
             incorporan sistemas de higiene con agua y, según el modelo, funciones
             como el secado, la regulación de temperatura o la limpieza
