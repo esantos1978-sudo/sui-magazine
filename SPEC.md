@@ -928,7 +928,7 @@ Cada `page.tsx` sigue este orden:
   - `title` como objeto: `default: "SUI Magazine | Diseño, bienestar y tecnología del baño inteligente"` y `template: "%s | SUI Magazine"`. La home usa el `default`; las páginas hijas declaran su título **sin** el sufijo de marca para que el template no lo duplique.
   - `description` editorial de una frase.
   - `alternates: { canonical: "/" }` para la home.
-  - Open Graph con `type: "website"`, `locale: "es_ES"`, `url`, `siteName`, `title`, `description` e `images` (`/logo.png`, 1774 × 887, `alt: "SUI Magazine"`): el logotipo oficial hace de imagen social por defecto.
+  - Open Graph con `type: "website"`, `locale: "es_ES"`, `url`, `siteName`, `title`, `description` e `images` (`/og-default.jpg`, 1200 × 630, `alt: "SUI Magazine"`): el logotipo ya no se usa como imagen social porque es vectorial (`/logo.svg`) y los previsualizadores no admiten SVG; la tarjeta es el lienzo con el wordmark.
   - Twitter Cards `summary_large_image` con la misma imagen social.
   - `viewport` separado con `themeColor: "#FAFAF9"` y `colorScheme: "light"`.
   - `manifest: "/manifest.json"`, que enlaza el manifiesto servido desde `public/manifest.json`: `display: "standalone"`, `background_color: "#FAFAF9"`, `theme_color: "#FAFAF9"` e icono `/icon.svg` (`any maskable`).
@@ -938,9 +938,9 @@ Cada `page.tsx` sigue este orden:
 - Los artículos y páginas editoriales usan `type: "article"`; la home usa `website`.
 - `src/app/robots.ts` genera `/robots.txt` con la Metadata API de Next.js: permite todo el sitio, permite explícitamente `/_next/static/` y `/_next/image` (necesarios para el renderizado de Googlebot), bloquea solo `/api/` y declara el sitemap de producción.
 - `src/app/sitemap.ts` genera `/sitemap.xml` con la home, los seis silos, los índices editoriales, las páginas institucionales y los cinco artículos.
-- `src/app/layout.tsx` incluye un bloque JSON-LD global de tipo `WebSite` con `publisher` de tipo `Organization`; el logo oficial es `/logo.png` (el wordmark «Sui», 1774 × 887, PNG sobre fondo crema). El mismo logo lo declara `getArticleJsonLd()` en `src/content/articles.ts`.
+- `src/app/layout.tsx` incluye un bloque JSON-LD global de tipo `WebSite` con `publisher` de tipo `Organization`; el logo oficial es `/logo.svg` (el wordmark «Sui», 221 × 128, SVG con el trazado en `#292624` y fondo transparente). El mismo logo lo declara `getArticleJsonLd()` en `src/content/articles.ts`.
 - Las cinco páginas de artículo inyectan un bloque JSON-LD `Article` generado por `getArticleJsonLd()` en `src/content/articles.ts`. Incluye titular, extracto, imagen absoluta, autor, publisher y fechas. Las fechas siguen siendo provisionales (`2024-01-01`) hasta añadir fechas ISO por artículo.
-- La imagen social global es `/logo.png` (1774 × 887, PNG) y la usa la home y las páginas que no declaran `images` propias. `/og-default.jpg` (1200 × 630, JPEG) queda como recurso de reserva: si se prefiere una tarjeta social 1.91:1, componerla sobre ese lienzo con el nuevo logotipo.
+- La imagen social global es `/og-default.jpg` (1200 × 630, JPEG) y la usa la home y las páginas que no declaran `images` propias. El logotipo oficial (`/logo.svg`, 221 × 128) queda para el JSON-LD y los favicons, no para las tarjetas sociales: los previsualizadores de Facebook, X, LinkedIn y WhatsApp no admiten SVG.
 - **Open Graph no se fusiona:** en Next.js, el `openGraph` de una página sustituye por completo al del layout. Por eso los cinco artículos declaran un bloque completo: `title`, `description`, `url`, `siteName`, `locale: "es_ES"`, `type: "article"` e `images` con `article.image` en URL absoluta, sus dimensiones reales y `alt: article.imageAlt`; su Twitter Card también es propia. Así cada artículo comparte su portada y no la home.
 
 > **Nota de dominio:** el dominio definitivo es `https://suimagazine.com`. Si cambia, actualizar la constante `SITE_URL` en `src/content/articles.ts`, `metadataBase` en `src/app/layout.tsx`, y las URLs de `src/app/robots.ts` y `src/app/sitemap.ts`.

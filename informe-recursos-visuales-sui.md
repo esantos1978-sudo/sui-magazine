@@ -114,7 +114,7 @@ metadatos ni estructura de las páginas.
 ## 4. Imágenes revisadas
 
 Se inspeccionaron visualmente los **36 archivos** de `public/images/` (no solo
-sus rutas) y los tres recursos gráficos de la raíz (`logo.png`,
+sus rutas) y los tres recursos gráficos de la raíz (`logo.svg`,
 `og-default.jpg`, `icon.svg`). 30 de esos archivos se sirven en alguna de las
 31 páginas; 120 etiquetas `<img>` en las 62 vistas-ruta.
 
